@@ -22,6 +22,7 @@ AstralSightStudios/AstroBox-Repo
 aws-samples/sample-amazon-connect-posture-assessment
 Axarva/dotfiles-2.0
 bedah-kym/kazi-core
+bonguynvan/tradecanvas
 brig-sh/brig
 bulwarkmail/webmail
 burnash/gspread
@@ -42,8 +43,10 @@ Dumhouse/clavis
 EJRyan89/coding-agent-skills
 engram-agents/engram
 esploro-group/autoxgb
+eugenioenko/autentico
 F5Networks/f5-ipam-controller
 FactoryGameFan/factorio-blueprint-editor
+fahmeddd/radarbench
 fatihuzuntas/unhusk
 fredaime/sayfirst-control-plane
 fukubie/StockLlama

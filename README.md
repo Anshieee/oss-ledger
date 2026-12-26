@@ -1,6 +1,6 @@
 # OSS Contributions Ledger (`Anshieee/oss-ledger`)
 
-Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-26 06:30 UTC`.
+Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-26 09:33 UTC`.
 
 > Public data only — no local paths, tokens, or secrets are stored here.
 
@@ -8,18 +8,21 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 
 | Metric | Count |
 |---|---:|
-| Total PRs logged | **103** |
-| Unique repos contributed to | **103** |
+| Total PRs logged | **106** |
+| Unique repos contributed to | **106** |
 | Merged | **20** |
-| Open | **80** |
+| Open | **83** |
 | Closed (unmerged) | **3** |
 | Skipped candidates logged | 136 |
-| Excluded repos | 171 |
+| Excluded repos | 174 |
 
 ## Recent PRs (latest 30)
 
 | State | Repo | PR | Title |
 |---|---|---|---|
+| `OPEN` | `fahmeddd/radarbench` | [#33](https://github.com/fahmeddd/radarbench/pull/33) | docs: add beginner glossary of radar terms |
+| `OPEN` | `eugenioenko/autentico` | [#669](https://github.com/eugenioenko/autentico/pull/669) | docs: update MFA challenge lifetime to ten minutes |
+| `OPEN` | `bonguynvan/tradecanvas` | [#624](https://github.com/bonguynvan/tradecanvas/pull/624) | docs: add troubleshooting note for an empty headless chart |
 | `OPEN` | `volcano-sh/agentcube` | [#663](https://github.com/volcano-sh/agentcube/pull/663) | picod: preserve fractional timeout duration in timeout message |
 | `OPEN` | `sethdford/shipwright` | [#9372](https://github.com/sethdford/shipwright/pull/9372) | fix(roi): reject --days values that are not whole numbers >= 1 |
 | `OPEN` | `open-gsd/gsd-core` | [#7653](https://github.com/open-gsd/gsd-core/pull/7653) | fix(#7527): accept --ws=<name> in workflow GSD_WS parsing |
@@ -47,6 +50,3 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 | `OPEN` | `ys-ll/uniterm` | [#2017](https://github.com/ys-ll/uniterm/pull/2017) | fix(ai): operate every attached terminal directly |
 | `OPEN` | `EinggrauMFW/swan-agent` | [#143](https://github.com/EinggrauMFW/swan-agent/pull/143) | docs: add a quick-start guide in Bahasa Indonesia |
 | `MERGED` | `phil65/pyt3client` | [#22](https://github.com/phil65/pyt3client/pull/22) | fix: clamp wait timeout to at least 1 ms |
-| `OPEN` | `OpenPowerShift/RaptorStudio` | [#779](https://github.com/OpenPowerShift/RaptorStudio/pull/779) | fix(advisor): PM trigger placeholder, silent F5, wrapped cards, Show tab, unused |
-| `MERGED` | `phil65/clinspector` | [#47](https://github.com/phil65/clinspector/pull/47) | fix(synth_clap): strip extras from entry point attribute |
-| `OPEN` | `ArnabHira03/rem` | [#19](https://github.com/ArnabHira03/rem/pull/19) | fix(context): skip facts that don't fit instead of dropping the rest |
