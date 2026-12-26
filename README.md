@@ -1,6 +1,6 @@
 # OSS Contributions Ledger (`Anshieee/oss-ledger`)
 
-Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-26 11:45 UTC`.
+Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-26 11:47 UTC`.
 
 > Public data only — no local paths, tokens, or secrets are stored here.
 
@@ -8,18 +8,19 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 
 | Metric | Count |
 |---|---:|
-| Total PRs logged | **127** |
-| Unique repos contributed to | **127** |
+| Total PRs logged | **128** |
+| Unique repos contributed to | **128** |
 | Merged | **20** |
-| Open | **104** |
+| Open | **105** |
 | Closed (unmerged) | **3** |
 | Skipped candidates logged | 160 |
-| Excluded repos | 195 |
+| Excluded repos | 196 |
 
 ## Recent PRs (latest 30)
 
 | State | Repo | PR | Title |
 |---|---|---|---|
+| `OPEN` | `mesa/mesa-examples` | [#596](https://github.com/mesa/mesa-examples/pull/596) | Start example apps with the model their controls show |
 | `OPEN` | `Project-OSRM/osrm-text-instructions` | [#393](https://github.com/Project-OSRM/osrm-text-instructions/pull/393) | Fix continue, end of road, fork, merge, new name relying on default modifier |
 | `OPEN` | `UiPath/uipath-python` | [#2139](https://github.com/UiPath/uipath-python/pull/2139) | fix(cli): keep entry point uniqueId stable across uipath init runs |
 | `OPEN` | `Aaqibhafeezkhan/NoCodeComments` | [#168](https://github.com/Aaqibhafeezkhan/NoCodeComments/pull/168) | feat(language): handle fixed-format COBOL comment records |
@@ -49,4 +50,3 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 | `OPEN` | `open-gsd/gsd-core` | [#7653](https://github.com/open-gsd/gsd-core/pull/7653) | fix(#7527): accept --ws=<name> in workflow GSD_WS parsing |
 | `OPEN` | `tagben/forgemesh` | [#7](https://github.com/tagben/forgemesh/pull/7) | Support PostgreSQL as a source database |
 | `OPEN` | `STGime/euroback` | [#1153](https://github.com/STGime/euroback/pull/1153) | Re-apply the live-lookup auth.email() / auth_email() bodies (#636) |
-| `OPEN` | `NatLabRockies/GridAnalysisToolkit` | [#48](https://github.com/NatLabRockies/GridAnalysisToolkit/pull/48) | fix: render load heatmap/duration curve and fix donut label layout |
