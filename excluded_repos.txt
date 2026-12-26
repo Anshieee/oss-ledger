@@ -177,6 +177,7 @@ toonvanstrijp/nestjs-i18n
 townsendmerino/ken
 tsiemens/gmail-tools
 Tuhin-SnapD/GoProxy
+UiPath/uipath-python
 ultradevx/oopsdex
 vega/vega
 vishwagw/KOMPAS-GCS

@@ -1,6 +1,6 @@
 # OSS Contributions Ledger (`Anshieee/oss-ledger`)
 
-Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-26 11:30 UTC`.
+Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-26 11:42 UTC`.
 
 > Public data only — no local paths, tokens, or secrets are stored here.
 
@@ -8,18 +8,19 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 
 | Metric | Count |
 |---|---:|
-| Total PRs logged | **125** |
-| Unique repos contributed to | **125** |
+| Total PRs logged | **126** |
+| Unique repos contributed to | **126** |
 | Merged | **20** |
-| Open | **102** |
+| Open | **103** |
 | Closed (unmerged) | **3** |
 | Skipped candidates logged | 160 |
-| Excluded repos | 193 |
+| Excluded repos | 194 |
 
 ## Recent PRs (latest 30)
 
 | State | Repo | PR | Title |
 |---|---|---|---|
+| `OPEN` | `UiPath/uipath-python` | [#2139](https://github.com/UiPath/uipath-python/pull/2139) | fix(cli): keep entry point uniqueId stable across uipath init runs |
 | `OPEN` | `Aaqibhafeezkhan/NoCodeComments` | [#168](https://github.com/Aaqibhafeezkhan/NoCodeComments/pull/168) | feat(language): handle fixed-format COBOL comment records |
 | `OPEN` | `springfall2008/batpred` | [#7024](https://github.com/springfall2008/batpred/pull/7024) | fix(web): escape Home Assistant names and units in the classic charts and contro |
 | `OPEN` | `dusan-maintains/oss-maintenance-log` | [#8](https://github.com/dusan-maintains/oss-maintenance-log/pull/8) | feat(cli): detect monorepo workspaces and scan all package.json files |
@@ -49,4 +50,3 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 | `OPEN` | `STGime/euroback` | [#1153](https://github.com/STGime/euroback/pull/1153) | Re-apply the live-lookup auth.email() / auth_email() bodies (#636) |
 | `OPEN` | `NatLabRockies/GridAnalysisToolkit` | [#48](https://github.com/NatLabRockies/GridAnalysisToolkit/pull/48) | fix: render load heatmap/duration curve and fix donut label layout |
 | `OPEN` | `nikhilxsunder/cultivars-engine` | [#700](https://github.com/nikhilxsunder/cultivars-engine/pull/700) | fix: emit StabilityWarning at boundary fits and replace bare raises |
-| `CLOSED` | `Salk-Harnessing-Plants-Initiative/bloom` | [#1261](https://github.com/Salk-Harnessing-Plants-Initiative/bloom/pull/1261) | fix(bloomctl): word no-manifest reconciliation for all-fail stage-in |
