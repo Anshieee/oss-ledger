@@ -79,6 +79,7 @@ inguardians/peirates
 integry/propr
 intent-driven-ai/garura
 Jatinprajapati7869/wordtide
+javierbits/repobeagle
 JoahanMorales/upiixia-agentic-kit
 johanix/tdns
 jpochyla/psst
