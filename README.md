@@ -1,6 +1,6 @@
 # OSS Contributions Ledger (`Anshieee/oss-ledger`)
 
-Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-26 12:24 UTC`.
+Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-26 12:27 UTC`.
 
 > Public data only — no local paths, tokens, or secrets are stored here.
 
@@ -8,18 +8,19 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 
 | Metric | Count |
 |---|---:|
-| Total PRs logged | **132** |
-| Unique repos contributed to | **132** |
+| Total PRs logged | **133** |
+| Unique repos contributed to | **133** |
 | Merged | **20** |
-| Open | **109** |
+| Open | **110** |
 | Closed (unmerged) | **3** |
 | Skipped candidates logged | 163 |
-| Excluded repos | 200 |
+| Excluded repos | 201 |
 
 ## Recent PRs (latest 30)
 
 | State | Repo | PR | Title |
 |---|---|---|---|
+| `OPEN` | `SabakiHQ/Sabaki` | [#1162](https://github.com/SabakiHQ/Sabaki/pull/1162) | Ignore setup/edit nodes when numbering moves |
 | `OPEN` | `d-kavinraja/openbridge` | [#225](https://github.com/d-kavinraja/openbridge/pull/225) | fix(proxy): preserve thinking/tool-choice/media translation fidelity |
 | `OPEN` | `remotestorage/remotestorage.js` | [#1463](https://github.com/remotestorage/remotestorage.js/pull/1463) | Clear IndexedDB cache before deleting on disconnect |
 | `OPEN` | `awslabs/cli-agent-orchestrator` | [#2066](https://github.com/awslabs/cli-agent-orchestrator/pull/2066) | fix(terminals): close all of a caller's waits with the deferred-failure notice ( |
@@ -49,4 +50,3 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 | `OPEN` | `fahmeddd/radarbench` | [#33](https://github.com/fahmeddd/radarbench/pull/33) | docs: add beginner glossary of radar terms |
 | `OPEN` | `eugenioenko/autentico` | [#669](https://github.com/eugenioenko/autentico/pull/669) | docs: update MFA challenge lifetime to ten minutes |
 | `OPEN` | `bonguynvan/tradecanvas` | [#624](https://github.com/bonguynvan/tradecanvas/pull/624) | docs: add troubleshooting note for an empty headless chart |
-| `OPEN` | `volcano-sh/agentcube` | [#663](https://github.com/volcano-sh/agentcube/pull/663) | picod: preserve fractional timeout duration in timeout message |

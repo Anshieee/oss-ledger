@@ -150,6 +150,7 @@ rjenks/pf2e-mcp
 rossoctl/context-guru
 runrunliuliu/swarm-orca
 s3onghyun/agent-otel-kit
+SabakiHQ/Sabaki
 saksham10arora-dotcom/ecx
 Salk-Harnessing-Plants-Initiative/bloom
 scipopt/PySCIPOpt
