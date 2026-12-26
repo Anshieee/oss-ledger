@@ -132,6 +132,7 @@ pragmatest-dev/testerkit
 Pranav322/deepdoc
 pranuthi777/testgen-ai
 priompt/priompt
+Project-OSRM/osrm-text-instructions
 projectsveltos/addon-controller
 provlift/provlift
 python-pendulum/pendulum
