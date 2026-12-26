@@ -74,6 +74,7 @@ jpochyla/psst
 jsverify/jsverify
 Komet/MediaElch
 Konay1092/nestforge
+Kuldeeep18/LeadOrbit
 kush0o7/Redline-Agent-Safety-Eval
 langgenius/dify
 libratbag/libratbag
@@ -96,6 +97,7 @@ mstpd/mstpd
 myballast/ballast
 NAMAN-VERMA-02/wirecheck
 NatLabRockies/GridAnalysisToolkit
+Nauro-AI/nauro
 nazarli-shabnam/devkit
 neul-labs/stratafs
 nicktoumpelis/clocwork
