@@ -1,6 +1,6 @@
 # OSS Contributions Ledger (`Anshieee/oss-ledger`)
 
-Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-26 15:41 UTC`.
+Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-26 15:49 UTC`.
 
 > Public data only — no local paths, tokens, or secrets are stored here.
 
@@ -8,18 +8,19 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 
 | Metric | Count |
 |---|---:|
-| Total PRs logged | **146** |
-| Unique repos contributed to | **146** |
+| Total PRs logged | **147** |
+| Unique repos contributed to | **147** |
 | Merged | **20** |
-| Open | **123** |
+| Open | **124** |
 | Closed (unmerged) | **3** |
 | Skipped candidates logged | 175 |
-| Excluded repos | 214 |
+| Excluded repos | 215 |
 
 ## Recent PRs (latest 30)
 
 | State | Repo | PR | Title |
 |---|---|---|---|
+| `OPEN` | `msoedov/mesa` | [#51](https://github.com/msoedov/mesa/pull/51) | feat: add mesa worktrees list and prune command |
 | `OPEN` | `Aaqibhafeezkhan/GameVault` | [#212](https://github.com/Aaqibhafeezkhan/GameVault/pull/212) | fix(sound): close AudioContext on useSound unmount |
 | `OPEN` | `haseeb786-code/portal-app` | [#138](https://github.com/haseeb786-code/portal-app/pull/138) | Sanitize backticks and brackets in Telegram margin alerts |
 | `OPEN` | `PedValme/foreman` | [#191](https://github.com/PedValme/foreman/pull/191) | fix: read UTF-16 BOM text files for secret scanning |
@@ -49,4 +50,3 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 | `OPEN` | `sujalmallick/pqc-migration-skill` | [#346](https://github.com/sujalmallick/pqc-migration-skill/pull/346) | fix(cbom): tighten pqc_ready checks and harden lockfile parsing |
 | `OPEN` | `genome-spy/genome-spy` | [#1018](https://github.com/genome-spy/genome-spy/pull/1018) | fix(core): normalize missing BigBed custom text fields |
 | `OPEN` | `saksham10arora-dotcom/ecx` | [#277](https://github.com/saksham10arora-dotcom/ecx/pull/277) | Block remaining diskutil erase commands in guard |
-| `OPEN` | `objectstack-ai/objectstack` | [#45939](https://github.com/objectstack-ai/objectstack/pull/45939) | fix(automation): keep stable hash and policy link parameters out of signatures |
