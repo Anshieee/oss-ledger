@@ -1,6 +1,6 @@
 # OSS Contributions Ledger (`Anshieee/oss-ledger`)
 
-Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-26 10:44 UTC`.
+Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-26 10:57 UTC`.
 
 > Public data only — no local paths, tokens, or secrets are stored here.
 
@@ -8,18 +8,20 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 
 | Metric | Count |
 |---|---:|
-| Total PRs logged | **117** |
-| Unique repos contributed to | **117** |
+| Total PRs logged | **119** |
+| Unique repos contributed to | **119** |
 | Merged | **20** |
-| Open | **94** |
+| Open | **96** |
 | Closed (unmerged) | **3** |
-| Skipped candidates logged | 149 |
-| Excluded repos | 185 |
+| Skipped candidates logged | 155 |
+| Excluded repos | 187 |
 
 ## Recent PRs (latest 30)
 
 | State | Repo | PR | Title |
 |---|---|---|---|
+| `OPEN` | `genome-spy/genome-spy` | [#1018](https://github.com/genome-spy/genome-spy/pull/1018) | fix(core): normalize missing BigBed custom text fields |
+| `OPEN` | `saksham10arora-dotcom/ecx` | [#277](https://github.com/saksham10arora-dotcom/ecx/pull/277) | Block remaining diskutil erase commands in guard |
 | `OPEN` | `objectstack-ai/objectstack` | [#45939](https://github.com/objectstack-ai/objectstack/pull/45939) | fix(automation): keep stable hash and policy link parameters out of signatures |
 | `OPEN` | `lexfrei/cloudflare-tunnel-gateway-controller` | [#1207](https://github.com/lexfrei/cloudflare-tunnel-gateway-controller/pull/1207) | fix(proxy): isolate listeners across Gateways on one data plane |
 | `OPEN` | `yinweinidongle/screen-picture-demo` | [#55](https://github.com/yinweinidongle/screen-picture-demo/pull/55) | docs(wind): document demo data fields and units |
@@ -48,5 +50,3 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 | `OPEN` | `mertkayacs/jevalt` | [#81](https://github.com/mertkayacs/jevalt/pull/81) | fix: point model and dataset references at the eschatia labs repositories |
 | `OPEN` | `fredaime/sayfirst-control-plane` | [#35](https://github.com/fredaime/sayfirst-control-plane/pull/35) | fix(control-plane): refuse status when installed contract files are gone |
 | `OPEN` | `tomo-chan/panemux` | [#664](https://github.com/tomo-chan/panemux/pull/664) | test: make login shell rc fixture independent of sh implementation |
-| `OPEN` | `mclemenceau/ubuntu-agentic-ftbfs` | [#19](https://github.com/mclemenceau/ubuntu-agentic-ftbfs/pull/19) | Builds: clean up a chroot killed before Unpacking |
-| `MERGED` | `WingedGuardian/GENesis-AGI` | [#6065](https://github.com/WingedGuardian/GENesis-AGI/pull/6065) | fix: qualify Tailscale installed message after partial write |

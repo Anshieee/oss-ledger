@@ -55,6 +55,7 @@ fredaime/sayfirst-control-plane
 fukubie/StockLlama
 futurelastic/muster
 gateweavehq/agents
+genome-spy/genome-spy
 getkelp/kelp
 getludic/ludic
 GNS3/gns3-web-ui
@@ -139,6 +140,7 @@ rjenks/pf2e-mcp
 rossoctl/context-guru
 runrunliuliu/swarm-orca
 s3onghyun/agent-otel-kit
+saksham10arora-dotcom/ecx
 Salk-Harnessing-Plants-Initiative/bloom
 scipopt/PySCIPOpt
 seifheakal/blue-harness
