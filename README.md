@@ -1,6 +1,6 @@
 # OSS Contributions Ledger (`Anshieee/oss-ledger`)
 
-Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-26 10:28 UTC`.
+Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-26 10:33 UTC`.
 
 > Public data only — no local paths, tokens, or secrets are stored here.
 
@@ -8,18 +8,19 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 
 | Metric | Count |
 |---|---:|
-| Total PRs logged | **112** |
-| Unique repos contributed to | **112** |
+| Total PRs logged | **113** |
+| Unique repos contributed to | **113** |
 | Merged | **20** |
-| Open | **89** |
+| Open | **90** |
 | Closed (unmerged) | **3** |
-| Skipped candidates logged | 146 |
-| Excluded repos | 180 |
+| Skipped candidates logged | 147 |
+| Excluded repos | 181 |
 
 ## Recent PRs (latest 30)
 
 | State | Repo | PR | Title |
 |---|---|---|---|
+| `OPEN` | `getludic/ludic` | [#222](https://github.com/getludic/ludic/pull/222) | docs(skills): Document catalog CSS utilities |
 | `OPEN` | `openvibely/openvibely` | [#2506](https://github.com/openvibely/openvibely/pull/2506) | fix(output): honor status reasons containing balanced brackets |
 | `OPEN` | `FootprintAI/Containarium` | [#4700](https://github.com/FootprintAI/Containarium/pull/4700) | fix(crew): record each member's box on the crew run for TailRunLog |
 | `OPEN` | `Nauro-AI/nauro` | [#916](https://github.com/Nauro-AI/nauro/pull/916) | fix(graph): render closed left-margin fenced code blocks in decision bodies |
@@ -49,4 +50,3 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 | `OPEN` | `kush0o7/Redline-Agent-Safety-Eval` | [#22](https://github.com/kush0o7/Redline-Agent-Safety-Eval/pull/22) | test(judge): add adversarial keyword-judge suite and fix refusal-then-compliance |
 | `OPEN` | `nicktoumpelis/clocwork` | [#144](https://github.com/nicktoumpelis/clocwork/pull/144) | Close sqlite connections in the test fixtures |
 | `OPEN` | `ssm123ssm/statClaim` | [#16](https://github.com/ssm123ssm/statClaim/pull/16) | docs(tutorial): compare equality, difference, and inequality nulls |
-| `OPEN` | `rocksolidlabs/conductor` | [#1357](https://github.com/rocksolidlabs/conductor/pull/1357) | fix(web): name the chat or terminal an inbox item opens |

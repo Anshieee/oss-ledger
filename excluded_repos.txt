@@ -55,6 +55,7 @@ fukubie/StockLlama
 futurelastic/muster
 gateweavehq/agents
 getkelp/kelp
+getludic/ludic
 GNS3/gns3-web-ui
 gombit-dev/gombit-forge
 goodput-dev/llmprogram-ts
