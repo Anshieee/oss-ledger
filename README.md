@@ -1,6 +1,6 @@
 # OSS Contributions Ledger (`Anshieee/oss-ledger`)
 
-Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-26 05:41 UTC`.
+Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-26 06:30 UTC`.
 
 > Public data only — no local paths, tokens, or secrets are stored here.
 
@@ -8,18 +8,21 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 
 | Metric | Count |
 |---|---:|
-| Total PRs logged | **100** |
-| Unique repos contributed to | **100** |
+| Total PRs logged | **103** |
+| Unique repos contributed to | **103** |
 | Merged | **20** |
-| Open | **77** |
+| Open | **80** |
 | Closed (unmerged) | **3** |
-| Skipped candidates logged | 134 |
-| Excluded repos | 168 |
+| Skipped candidates logged | 136 |
+| Excluded repos | 171 |
 
 ## Recent PRs (latest 30)
 
 | State | Repo | PR | Title |
 |---|---|---|---|
+| `OPEN` | `volcano-sh/agentcube` | [#663](https://github.com/volcano-sh/agentcube/pull/663) | picod: preserve fractional timeout duration in timeout message |
+| `OPEN` | `sethdford/shipwright` | [#9372](https://github.com/sethdford/shipwright/pull/9372) | fix(roi): reject --days values that are not whole numbers >= 1 |
+| `OPEN` | `open-gsd/gsd-core` | [#7653](https://github.com/open-gsd/gsd-core/pull/7653) | fix(#7527): accept --ws=<name> in workflow GSD_WS parsing |
 | `OPEN` | `tagben/forgemesh` | [#7](https://github.com/tagben/forgemesh/pull/7) | Support PostgreSQL as a source database |
 | `OPEN` | `STGime/euroback` | [#1153](https://github.com/STGime/euroback/pull/1153) | Re-apply the live-lookup auth.email() / auth_email() bodies (#636) |
 | `OPEN` | `NatLabRockies/GridAnalysisToolkit` | [#48](https://github.com/NatLabRockies/GridAnalysisToolkit/pull/48) | fix: render load heatmap/duration curve and fix donut label layout |
@@ -47,6 +50,3 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 | `OPEN` | `OpenPowerShift/RaptorStudio` | [#779](https://github.com/OpenPowerShift/RaptorStudio/pull/779) | fix(advisor): PM trigger placeholder, silent F5, wrapped cards, Show tab, unused |
 | `MERGED` | `phil65/clinspector` | [#47](https://github.com/phil65/clinspector/pull/47) | fix(synth_clap): strip extras from entry point attribute |
 | `OPEN` | `ArnabHira03/rem` | [#19](https://github.com/ArnabHira03/rem/pull/19) | fix(context): skip facts that don't fit instead of dropping the rest |
-| `OPEN` | `SebastienMelki/sebuf` | [#269](https://github.com/SebastienMelki/sebuf/pull/269) | fix(openapiv3): stop emitting synthetic map-entry schemas |
-| `OPEN` | `PCBZ/cad-autofill` | [#88](https://github.com/PCBZ/cad-autofill/pull/88) | text_fields: type over Candata's default 0.00 / 0 in numeric boxes |
-| `OPEN` | `AstroVela/vane` | [#1154](https://github.com/AstroVela/vane/pull/1154) | [fix](ai) Resolve Google model families and enforce sampling deprecation |

@@ -99,6 +99,7 @@ nikhilxsunder/cultivars-engine
 NotRequiem/VMAware
 oLucasAguilar/tuya-beacon-linux
 OMPATHAKOP/creator-skills
+open-gsd/gsd-core
 OpenDataEnsemble/ode
 opensourcedragon/cli-compat
 OthmaneBlial/FreeComputerUse
@@ -129,6 +130,7 @@ Salk-Harnessing-Plants-Initiative/bloom
 scipopt/PySCIPOpt
 seifheakal/blue-harness
 select-db/select
+sethdford/shipwright
 SeyZ/jsonapi-serializer
 SHUKE-LABS/agent-quota-gateway
 Skelf-Research/anouk
@@ -157,6 +159,7 @@ Tuhin-SnapD/GoProxy
 ultradevx/oopsdex
 vega/vega
 vishwagw/KOMPAS-GCS
+volcano-sh/agentcube
 waqas-rashid1/agent-tape
 WingedGuardian/GENesis-AGI
 WLAN-Pi/wlanpi-profiler
