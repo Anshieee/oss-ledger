@@ -49,6 +49,7 @@ F5Networks/f5-ipam-controller
 FactoryGameFan/factorio-blueprint-editor
 fahmeddd/radarbench
 fatihuzuntas/unhusk
+FootprintAI/Containarium
 fredaime/sayfirst-control-plane
 fukubie/StockLlama
 futurelastic/muster
@@ -108,6 +109,7 @@ OMPATHAKOP/creator-skills
 open-gsd/gsd-core
 OpenDataEnsemble/ode
 opensourcedragon/cli-compat
+openvibely/openvibely
 OthmaneBlial/FreeComputerUse
 ozkanerbatuhan/assistant-os
 ozkanerbatuhan/whisperkey

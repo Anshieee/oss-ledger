@@ -1,6 +1,6 @@
 # OSS Contributions Ledger (`Anshieee/oss-ledger`)
 
-Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-26 09:43 UTC`.
+Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-26 10:18 UTC`.
 
 > Public data only — no local paths, tokens, or secrets are stored here.
 
@@ -8,18 +8,20 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 
 | Metric | Count |
 |---|---:|
-| Total PRs logged | **110** |
-| Unique repos contributed to | **110** |
+| Total PRs logged | **112** |
+| Unique repos contributed to | **112** |
 | Merged | **20** |
-| Open | **87** |
+| Open | **89** |
 | Closed (unmerged) | **3** |
-| Skipped candidates logged | 138 |
-| Excluded repos | 178 |
+| Skipped candidates logged | 140 |
+| Excluded repos | 180 |
 
 ## Recent PRs (latest 30)
 
 | State | Repo | PR | Title |
 |---|---|---|---|
+| `OPEN` | `openvibely/openvibely` | [#2506](https://github.com/openvibely/openvibely/pull/2506) | fix(output): honor status reasons containing balanced brackets |
+| `OPEN` | `FootprintAI/Containarium` | [#4700](https://github.com/FootprintAI/Containarium/pull/4700) | fix(crew): record each member's box on the crew run for TailRunLog |
 | `OPEN` | `Nauro-AI/nauro` | [#916](https://github.com/Nauro-AI/nauro/pull/916) | fix(graph): render closed left-margin fenced code blocks in decision bodies |
 | `OPEN` | `Kuldeeep18/LeadOrbit` | [#937](https://github.com/Kuldeeep18/LeadOrbit/pull/937) | fix(frontend): cap shortcuts retries, default missing roles to MEMBER, and avoid |
 | `OPEN` | `rivetsoft/apps` | [#861](https://github.com/rivetsoft/apps/pull/861) | Rivet Look and Rivet Term: use American spelling in descriptions and comments |
@@ -48,5 +50,3 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 | `OPEN` | `nicktoumpelis/clocwork` | [#144](https://github.com/nicktoumpelis/clocwork/pull/144) | Close sqlite connections in the test fixtures |
 | `OPEN` | `ssm123ssm/statClaim` | [#16](https://github.com/ssm123ssm/statClaim/pull/16) | docs(tutorial): compare equality, difference, and inequality nulls |
 | `OPEN` | `rocksolidlabs/conductor` | [#1357](https://github.com/rocksolidlabs/conductor/pull/1357) | fix(web): name the chat or terminal an inbox item opens |
-| `OPEN` | `UofT-CSC490-F2026/MoveMint` | [#78](https://github.com/UofT-CSC490-F2026/MoveMint/pull/78) | Reject non-string exercise_id in coaching requests |
-| `MERGED` | `ZeroDeng01/sublinkPro` | [#425](https://github.com/ZeroDeng01/sublinkPro/pull/425) | fix(airports): skip rechecks for metadata-only node updates |
