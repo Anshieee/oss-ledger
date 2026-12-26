@@ -1,6 +1,6 @@
 # OSS Contributions Ledger (`Anshieee/oss-ledger`)
 
-Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-26 11:47 UTC`.
+Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-26 11:58 UTC`.
 
 > Public data only — no local paths, tokens, or secrets are stored here.
 
@@ -8,18 +8,19 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 
 | Metric | Count |
 |---|---:|
-| Total PRs logged | **128** |
-| Unique repos contributed to | **128** |
+| Total PRs logged | **129** |
+| Unique repos contributed to | **129** |
 | Merged | **20** |
-| Open | **105** |
+| Open | **106** |
 | Closed (unmerged) | **3** |
-| Skipped candidates logged | 160 |
-| Excluded repos | 196 |
+| Skipped candidates logged | 162 |
+| Excluded repos | 197 |
 
 ## Recent PRs (latest 30)
 
 | State | Repo | PR | Title |
 |---|---|---|---|
+| `OPEN` | `ext/semantic-release-lerna` | [#345](https://github.com/ext/semantic-release-lerna/pull/345) | feat: validate plugin options in verifyConditions |
 | `OPEN` | `mesa/mesa-examples` | [#596](https://github.com/mesa/mesa-examples/pull/596) | Start example apps with the model their controls show |
 | `OPEN` | `Project-OSRM/osrm-text-instructions` | [#393](https://github.com/Project-OSRM/osrm-text-instructions/pull/393) | Fix continue, end of road, fork, merge, new name relying on default modifier |
 | `OPEN` | `UiPath/uipath-python` | [#2139](https://github.com/UiPath/uipath-python/pull/2139) | fix(cli): keep entry point uniqueId stable across uipath init runs |
@@ -49,4 +50,3 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 | `OPEN` | `sethdford/shipwright` | [#9372](https://github.com/sethdford/shipwright/pull/9372) | fix(roi): reject --days values that are not whole numbers >= 1 |
 | `OPEN` | `open-gsd/gsd-core` | [#7653](https://github.com/open-gsd/gsd-core/pull/7653) | fix(#7527): accept --ws=<name> in workflow GSD_WS parsing |
 | `OPEN` | `tagben/forgemesh` | [#7](https://github.com/tagben/forgemesh/pull/7) | Support PostgreSQL as a source database |
-| `OPEN` | `STGime/euroback` | [#1153](https://github.com/STGime/euroback/pull/1153) | Re-apply the live-lookup auth.email() / auth_email() bodies (#636) |

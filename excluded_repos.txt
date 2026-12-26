@@ -48,6 +48,7 @@ EJRyan89/coding-agent-skills
 engram-agents/engram
 esploro-group/autoxgb
 eugenioenko/autentico
+ext/semantic-release-lerna
 F5Networks/f5-ipam-controller
 FactoryGameFan/factorio-blueprint-editor
 fahmeddd/radarbench
