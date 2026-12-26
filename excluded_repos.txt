@@ -4,6 +4,7 @@ accreleus/quasar
 ACE-Music/ACE-Music-V1-Flash
 ActuallySeamless/Wheelshift
 adimalkar/quantserve
+AfiliKod/vip90-bet-core
 amosblomqvist/learnharness
 Anatomik5/codetovideo
 AndreasWillibaldWeber/MarkTeX

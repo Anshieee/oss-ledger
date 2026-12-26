@@ -1,6 +1,6 @@
 # OSS Contributions Ledger (`Anshieee/oss-ledger`)
 
-Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-26 10:33 UTC`.
+Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-26 10:37 UTC`.
 
 > Public data only — no local paths, tokens, or secrets are stored here.
 
@@ -8,18 +8,19 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 
 | Metric | Count |
 |---|---:|
-| Total PRs logged | **113** |
-| Unique repos contributed to | **113** |
+| Total PRs logged | **114** |
+| Unique repos contributed to | **114** |
 | Merged | **20** |
-| Open | **90** |
+| Open | **91** |
 | Closed (unmerged) | **3** |
-| Skipped candidates logged | 147 |
-| Excluded repos | 181 |
+| Skipped candidates logged | 149 |
+| Excluded repos | 182 |
 
 ## Recent PRs (latest 30)
 
 | State | Repo | PR | Title |
 |---|---|---|---|
+| `OPEN` | `AfiliKod/vip90-bet-core` | [#156](https://github.com/AfiliKod/vip90-bet-core/pull/156) | docs(product): add freshness convention and verification log to Known Limitation |
 | `OPEN` | `getludic/ludic` | [#222](https://github.com/getludic/ludic/pull/222) | docs(skills): Document catalog CSS utilities |
 | `OPEN` | `openvibely/openvibely` | [#2506](https://github.com/openvibely/openvibely/pull/2506) | fix(output): honor status reasons containing balanced brackets |
 | `OPEN` | `FootprintAI/Containarium` | [#4700](https://github.com/FootprintAI/Containarium/pull/4700) | fix(crew): record each member's box on the crew run for TailRunLog |
@@ -49,4 +50,3 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 | `MERGED` | `bedah-kym/kazi-core` | [#558](https://github.com/bedah-kym/kazi-core/pull/558) | fix(reminders): mark stale commitments missed instead of late |
 | `OPEN` | `kush0o7/Redline-Agent-Safety-Eval` | [#22](https://github.com/kush0o7/Redline-Agent-Safety-Eval/pull/22) | test(judge): add adversarial keyword-judge suite and fix refusal-then-compliance |
 | `OPEN` | `nicktoumpelis/clocwork` | [#144](https://github.com/nicktoumpelis/clocwork/pull/144) | Close sqlite connections in the test fixtures |
-| `OPEN` | `ssm123ssm/statClaim` | [#16](https://github.com/ssm123ssm/statClaim/pull/16) | docs(tutorial): compare equality, difference, and inequality nulls |
