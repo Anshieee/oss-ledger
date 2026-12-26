@@ -70,6 +70,7 @@ gombit-dev/gombit-forge
 goodput-dev/llmprogram-ts
 halilkesgin/prwitness
 HarshDubey23/SELLABLE
+haseeb786-code/portal-app
 HeshamFS/materials-simulation-skills
 hfaran/piazza-api
 highflame-ai/zeroid
