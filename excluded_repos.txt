@@ -6,6 +6,7 @@ ACE-Music/ACE-Music-V1-Flash
 ActuallySeamless/Wheelshift
 adimalkar/quantserve
 AfiliKod/vip90-bet-core
+AidanWelch/OpenTrafficCamMap
 amosblomqvist/learnharness
 Anatomik5/codetovideo
 AndreasWillibaldWeber/MarkTeX
@@ -142,6 +143,7 @@ Project-OSRM/osrm-text-instructions
 projectsveltos/addon-controller
 provlift/provlift
 python-pendulum/pendulum
+radiantearth/stac-spec
 rafifmsn/celerum
 raylsnetwork/Enygma
 react-page/react-page

@@ -1,6 +1,6 @@
 # OSS Contributions Ledger (`Anshieee/oss-ledger`)
 
-Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-26 13:20 UTC`.
+Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-26 15:02 UTC`.
 
 > Public data only — no local paths, tokens, or secrets are stored here.
 
@@ -8,18 +8,20 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 
 | Metric | Count |
 |---|---:|
-| Total PRs logged | **137** |
-| Unique repos contributed to | **137** |
+| Total PRs logged | **139** |
+| Unique repos contributed to | **139** |
 | Merged | **20** |
-| Open | **114** |
+| Open | **116** |
 | Closed (unmerged) | **3** |
 | Skipped candidates logged | 170 |
-| Excluded repos | 205 |
+| Excluded repos | 207 |
 
 ## Recent PRs (latest 30)
 
 | State | Repo | PR | Title |
 |---|---|---|---|
+| `OPEN` | `radiantearth/stac-spec` | [#1408](https://github.com/radiantearth/stac-spec/pull/1408) | docs: rename collection extents heading to extent |
+| `OPEN` | `AidanWelch/OpenTrafficCamMap` | [#32](https://github.com/AidanWelch/OpenTrafficCamMap/pull/32) | Migrate US state/province keys to ISO 3166-2 codes |
 | `OPEN` | `openwhyd/openwhyd` | [#1029](https://github.com/openwhyd/openwhyd/pull/1029) | fix(email): handle non-JSON MailerSend error responses |
 | `OPEN` | `ServeRest/ServeRest` | [#667](https://github.com/ServeRest/ServeRest/pull/667) | fix: tirar email e senha do payload do token JWT |
 | `OPEN` | `Kitware/vtk-js` | [#3842](https://github.com/Kitware/vtk-js/pull/3842) | feat(Cell): consolidate intersectWithLine signature |
@@ -48,5 +50,3 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 | `OPEN` | `openvibely/openvibely` | [#2506](https://github.com/openvibely/openvibely/pull/2506) | fix(output): honor status reasons containing balanced brackets |
 | `OPEN` | `FootprintAI/Containarium` | [#4700](https://github.com/FootprintAI/Containarium/pull/4700) | fix(crew): record each member's box on the crew run for TailRunLog |
 | `OPEN` | `Nauro-AI/nauro` | [#916](https://github.com/Nauro-AI/nauro/pull/916) | fix(graph): render closed left-margin fenced code blocks in decision bodies |
-| `OPEN` | `Kuldeeep18/LeadOrbit` | [#937](https://github.com/Kuldeeep18/LeadOrbit/pull/937) | fix(frontend): cap shortcuts retries, default missing roles to MEMBER, and avoid |
-| `OPEN` | `rivetsoft/apps` | [#861](https://github.com/rivetsoft/apps/pull/861) | Rivet Look and Rivet Term: use American spelling in descriptions and comments |
