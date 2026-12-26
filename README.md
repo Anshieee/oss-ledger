@@ -1,6 +1,6 @@
 # OSS Contributions Ledger (`Anshieee/oss-ledger`)
 
-Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-26 12:47 UTC`.
+Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-26 13:07 UTC`.
 
 > Public data only — no local paths, tokens, or secrets are stored here.
 
@@ -8,18 +8,19 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 
 | Metric | Count |
 |---|---:|
-| Total PRs logged | **134** |
-| Unique repos contributed to | **134** |
+| Total PRs logged | **135** |
+| Unique repos contributed to | **135** |
 | Merged | **20** |
-| Open | **111** |
+| Open | **112** |
 | Closed (unmerged) | **3** |
 | Skipped candidates logged | 168 |
-| Excluded repos | 202 |
+| Excluded repos | 203 |
 
 ## Recent PRs (latest 30)
 
 | State | Repo | PR | Title |
 |---|---|---|---|
+| `OPEN` | `Kitware/vtk-js` | [#3842](https://github.com/Kitware/vtk-js/pull/3842) | feat(Cell): consolidate intersectWithLine signature |
 | `OPEN` | `WordPress/wordpress-playground` | [#5024](https://github.com/WordPress/wordpress-playground/pull/5024) | [MCP] Read site info on scoped multisites |
 | `OPEN` | `SabakiHQ/Sabaki` | [#1162](https://github.com/SabakiHQ/Sabaki/pull/1162) | Ignore setup/edit nodes when numbering moves |
 | `OPEN` | `d-kavinraja/openbridge` | [#225](https://github.com/d-kavinraja/openbridge/pull/225) | fix(proxy): preserve thinking/tool-choice/media translation fidelity |
@@ -49,4 +50,3 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 | `OPEN` | `rivetsoft/apps` | [#861](https://github.com/rivetsoft/apps/pull/861) | Rivet Look and Rivet Term: use American spelling in descriptions and comments |
 | `OPEN` | `Anatomik5/codetovideo` | [#56](https://github.com/Anatomik5/codetovideo/pull/56) | docs: add run report guidance example (#53) |
 | `OPEN` | `fahmeddd/radarbench` | [#33](https://github.com/fahmeddd/radarbench/pull/33) | docs: add beginner glossary of radar terms |
-| `OPEN` | `eugenioenko/autentico` | [#669](https://github.com/eugenioenko/autentico/pull/669) | docs: update MFA challenge lifetime to ten minutes |

@@ -82,6 +82,7 @@ JoahanMorales/upiixia-agentic-kit
 johanix/tdns
 jpochyla/psst
 jsverify/jsverify
+Kitware/vtk-js
 Komet/MediaElch
 Konay1092/nestforge
 Kuldeeep18/LeadOrbit
