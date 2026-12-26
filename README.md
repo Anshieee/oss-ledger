@@ -1,6 +1,6 @@
 # OSS Contributions Ledger (`Anshieee/oss-ledger`)
 
-Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-26 11:10 UTC`.
+Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-26 11:17 UTC`.
 
 > Public data only — no local paths, tokens, or secrets are stored here.
 
@@ -8,18 +8,19 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 
 | Metric | Count |
 |---|---:|
-| Total PRs logged | **122** |
-| Unique repos contributed to | **122** |
+| Total PRs logged | **123** |
+| Unique repos contributed to | **123** |
 | Merged | **20** |
-| Open | **99** |
+| Open | **100** |
 | Closed (unmerged) | **3** |
-| Skipped candidates logged | 155 |
-| Excluded repos | 190 |
+| Skipped candidates logged | 158 |
+| Excluded repos | 191 |
 
 ## Recent PRs (latest 30)
 
 | State | Repo | PR | Title |
 |---|---|---|---|
+| `OPEN` | `dusan-maintains/oss-maintenance-log` | [#8](https://github.com/dusan-maintains/oss-maintenance-log/pull/8) | feat(cli): detect monorepo workspaces and scan all package.json files |
 | `OPEN` | `JoahanMorales/upiixia-agentic-kit` | [#462](https://github.com/JoahanMorales/upiixia-agentic-kit/pull/462) | fix: publish start_once locks atomically with their mark |
 | `OPEN` | `omerdeb/computer-use-linux` | [#220](https://github.com/omerdeb/computer-use-linux/pull/220) | test(site): add landing page build integrity checks |
 | `OPEN` | `sujalmallick/pqc-migration-skill` | [#346](https://github.com/sujalmallick/pqc-migration-skill/pull/346) | fix(cbom): tighten pqc_ready checks and harden lockfile parsing |
@@ -49,4 +50,3 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 | `CLOSED` | `Salk-Harnessing-Plants-Initiative/bloom` | [#1261](https://github.com/Salk-Harnessing-Plants-Initiative/bloom/pull/1261) | fix(bloomctl): word no-manifest reconciliation for all-fail stage-in |
 | `OPEN` | `HeshamFS/materials-simulation-skills` | [#26](https://github.com/HeshamFS/materials-simulation-skills/pull/26) | Add OPTIMADE/NOMAD/Materials Project export and read-back to fair-simulation-pac |
 | `OPEN` | `oLucasAguilar/tuya-beacon-linux` | [#2](https://github.com/oLucasAguilar/tuya-beacon-linux/pull/2) | Support multiple lamps by name (CLI, daemon, GNOME menu) |
-| `OPEN` | `yash10019coder/JOB-BORG` | [#146](https://github.com/yash10019coder/JOB-BORG/pull/146) | fix(locations): bail on conflicting country-first dash segments |

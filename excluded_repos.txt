@@ -42,6 +42,7 @@ dsoftwareinc/gh-actions-manager
 dtrifiro/pytest-fzf
 Dukotah/hv
 Dumhouse/clavis
+dusan-maintains/oss-maintenance-log
 EJRyan89/coding-agent-skills
 engram-agents/engram
 esploro-group/autoxgb
