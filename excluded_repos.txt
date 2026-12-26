@@ -136,6 +136,7 @@ ozkanerbatuhan/whisperkey
 ParadevAI/Paradev
 pasekahq/paseka
 paul356/KiCad-AI-Assistant
+PedValme/foreman
 pgarrett-scripps/SagePeptideAmbiguityAnnotator
 pocketnetteam/pocketnet.core
 Podiom/Podiom

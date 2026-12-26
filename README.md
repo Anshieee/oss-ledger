@@ -1,6 +1,6 @@
 # OSS Contributions Ledger (`Anshieee/oss-ledger`)
 
-Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-26 15:20 UTC`.
+Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-26 15:27 UTC`.
 
 > Public data only — no local paths, tokens, or secrets are stored here.
 
@@ -8,18 +8,19 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 
 | Metric | Count |
 |---|---:|
-| Total PRs logged | **143** |
-| Unique repos contributed to | **143** |
+| Total PRs logged | **144** |
+| Unique repos contributed to | **144** |
 | Merged | **20** |
-| Open | **120** |
+| Open | **121** |
 | Closed (unmerged) | **3** |
-| Skipped candidates logged | 173 |
-| Excluded repos | 211 |
+| Skipped candidates logged | 175 |
+| Excluded repos | 212 |
 
 ## Recent PRs (latest 30)
 
 | State | Repo | PR | Title |
 |---|---|---|---|
+| `OPEN` | `PedValme/foreman` | [#191](https://github.com/PedValme/foreman/pull/191) | fix: read UTF-16 BOM text files for secret scanning |
 | `OPEN` | `aat19-06/EvalForge` | [#8](https://github.com/aat19-06/EvalForge/pull/8) | test: cover attempt budget violation in partial trace |
 | `OPEN` | `malkafen/sx` | [#581](https://github.com/malkafen/sx/pull/581) | fix: keep bad flag value intact when it contains " for " |
 | `OPEN` | `javierbits/repobeagle` | [#256](https://github.com/javierbits/repobeagle/pull/256) | ci: skip redundant non-required PR jobs |
@@ -49,4 +50,3 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 | `OPEN` | `objectstack-ai/objectstack` | [#45939](https://github.com/objectstack-ai/objectstack/pull/45939) | fix(automation): keep stable hash and policy link parameters out of signatures |
 | `OPEN` | `lexfrei/cloudflare-tunnel-gateway-controller` | [#1207](https://github.com/lexfrei/cloudflare-tunnel-gateway-controller/pull/1207) | fix(proxy): isolate listeners across Gateways on one data plane |
 | `OPEN` | `yinweinidongle/screen-picture-demo` | [#55](https://github.com/yinweinidongle/screen-picture-demo/pull/55) | docs(wind): document demo data fields and units |
-| `OPEN` | `AfiliKod/vip90-bet-core` | [#156](https://github.com/AfiliKod/vip90-bet-core/pull/156) | docs(product): add freshness convention and verification log to Known Limitation |
