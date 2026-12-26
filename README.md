@@ -1,6 +1,6 @@
 # OSS Contributions Ledger (`Anshieee/oss-ledger`)
 
-Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-26 09:33 UTC`.
+Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-26 09:35 UTC`.
 
 > Public data only — no local paths, tokens, or secrets are stored here.
 
@@ -8,18 +8,20 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 
 | Metric | Count |
 |---|---:|
-| Total PRs logged | **106** |
-| Unique repos contributed to | **106** |
+| Total PRs logged | **108** |
+| Unique repos contributed to | **108** |
 | Merged | **20** |
-| Open | **83** |
+| Open | **85** |
 | Closed (unmerged) | **3** |
-| Skipped candidates logged | 136 |
-| Excluded repos | 174 |
+| Skipped candidates logged | 137 |
+| Excluded repos | 176 |
 
 ## Recent PRs (latest 30)
 
 | State | Repo | PR | Title |
 |---|---|---|---|
+| `OPEN` | `rivetsoft/apps` | [#861](https://github.com/rivetsoft/apps/pull/861) | Rivet Look and Rivet Term: use American spelling in descriptions and comments |
+| `OPEN` | `Anatomik5/codetovideo` | [#56](https://github.com/Anatomik5/codetovideo/pull/56) | docs: add run report guidance example (#53) |
 | `OPEN` | `fahmeddd/radarbench` | [#33](https://github.com/fahmeddd/radarbench/pull/33) | docs: add beginner glossary of radar terms |
 | `OPEN` | `eugenioenko/autentico` | [#669](https://github.com/eugenioenko/autentico/pull/669) | docs: update MFA challenge lifetime to ten minutes |
 | `OPEN` | `bonguynvan/tradecanvas` | [#624](https://github.com/bonguynvan/tradecanvas/pull/624) | docs: add troubleshooting note for an empty headless chart |
@@ -48,5 +50,3 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 | `MERGED` | `ZeroDeng01/sublinkPro` | [#425](https://github.com/ZeroDeng01/sublinkPro/pull/425) | fix(airports): skip rechecks for metadata-only node updates |
 | `OPEN` | `JohanLindvall/kubescrape` | [#121](https://github.com/JohanLindvall/kubescrape/pull/121) | fix(otlpingest): stop unused HTTP connections delaying shutdown |
 | `OPEN` | `ys-ll/uniterm` | [#2017](https://github.com/ys-ll/uniterm/pull/2017) | fix(ai): operate every attached terminal directly |
-| `OPEN` | `EinggrauMFW/swan-agent` | [#143](https://github.com/EinggrauMFW/swan-agent/pull/143) | docs: add a quick-start guide in Bahasa Indonesia |
-| `MERGED` | `phil65/pyt3client` | [#22](https://github.com/phil65/pyt3client/pull/22) | fix: clamp wait timeout to at least 1 ms |

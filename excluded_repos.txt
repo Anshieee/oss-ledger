@@ -5,6 +5,7 @@ ACE-Music/ACE-Music-V1-Flash
 ActuallySeamless/Wheelshift
 adimalkar/quantserve
 amosblomqvist/learnharness
+Anatomik5/codetovideo
 AndreasWillibaldWeber/MarkTeX
 anothrNick/github-tag-action
 Anshieee/after-hours
@@ -125,6 +126,7 @@ rafifmsn/celerum
 raylsnetwork/Enygma
 react-page/react-page
 ritz078/transform
+rivetsoft/apps
 rjenks/pf2e-mcp
 rossoctl/context-guru
 runrunliuliu/swarm-orca
