@@ -1,6 +1,6 @@
 # OSS Contributions Ledger (`Anshieee/oss-ledger`)
 
-Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-26 10:37 UTC`.
+Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-26 10:41 UTC`.
 
 > Public data only — no local paths, tokens, or secrets are stored here.
 
@@ -8,18 +8,20 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 
 | Metric | Count |
 |---|---:|
-| Total PRs logged | **114** |
-| Unique repos contributed to | **114** |
+| Total PRs logged | **116** |
+| Unique repos contributed to | **116** |
 | Merged | **20** |
-| Open | **91** |
+| Open | **93** |
 | Closed (unmerged) | **3** |
 | Skipped candidates logged | 149 |
-| Excluded repos | 182 |
+| Excluded repos | 184 |
 
 ## Recent PRs (latest 30)
 
 | State | Repo | PR | Title |
 |---|---|---|---|
+| `OPEN` | `lexfrei/cloudflare-tunnel-gateway-controller` | [#1207](https://github.com/lexfrei/cloudflare-tunnel-gateway-controller/pull/1207) | fix(proxy): isolate listeners across Gateways on one data plane |
+| `OPEN` | `yinweinidongle/screen-picture-demo` | [#55](https://github.com/yinweinidongle/screen-picture-demo/pull/55) | docs(wind): document demo data fields and units |
 | `OPEN` | `AfiliKod/vip90-bet-core` | [#156](https://github.com/AfiliKod/vip90-bet-core/pull/156) | docs(product): add freshness convention and verification log to Known Limitation |
 | `OPEN` | `getludic/ludic` | [#222](https://github.com/getludic/ludic/pull/222) | docs(skills): Document catalog CSS utilities |
 | `OPEN` | `openvibely/openvibely` | [#2506](https://github.com/openvibely/openvibely/pull/2506) | fix(output): honor status reasons containing balanced brackets |
@@ -48,5 +50,3 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 | `OPEN` | `mclemenceau/ubuntu-agentic-ftbfs` | [#19](https://github.com/mclemenceau/ubuntu-agentic-ftbfs/pull/19) | Builds: clean up a chroot killed before Unpacking |
 | `MERGED` | `WingedGuardian/GENesis-AGI` | [#6065](https://github.com/WingedGuardian/GENesis-AGI/pull/6065) | fix: qualify Tailscale installed message after partial write |
 | `MERGED` | `bedah-kym/kazi-core` | [#558](https://github.com/bedah-kym/kazi-core/pull/558) | fix(reminders): mark stale commitments missed instead of late |
-| `OPEN` | `kush0o7/Redline-Agent-Safety-Eval` | [#22](https://github.com/kush0o7/Redline-Agent-Safety-Eval/pull/22) | test(judge): add adversarial keyword-judge suite and fix refusal-then-compliance |
-| `OPEN` | `nicktoumpelis/clocwork` | [#144](https://github.com/nicktoumpelis/clocwork/pull/144) | Close sqlite connections in the test fixtures |
