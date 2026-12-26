@@ -99,6 +99,7 @@ mac-s-g/react-json-view
 malloydata/publisher
 maziyarpanahi/openmed
 mclemenceau/ubuntu-agentic-ftbfs
+Mermade/oas-kit
 mertkayacs/jevalt
 mertkayacs/jevoss
 mertkayacs/postkitty
