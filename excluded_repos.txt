@@ -107,6 +107,7 @@ neul-labs/stratafs
 nicktoumpelis/clocwork
 nikhilxsunder/cultivars-engine
 NotRequiem/VMAware
+objectstack-ai/objectstack
 oLucasAguilar/tuya-beacon-linux
 OMPATHAKOP/creator-skills
 open-gsd/gsd-core

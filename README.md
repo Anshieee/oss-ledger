@@ -1,6 +1,6 @@
 # OSS Contributions Ledger (`Anshieee/oss-ledger`)
 
-Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-26 10:41 UTC`.
+Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-26 10:44 UTC`.
 
 > Public data only — no local paths, tokens, or secrets are stored here.
 
@@ -8,18 +8,19 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 
 | Metric | Count |
 |---|---:|
-| Total PRs logged | **116** |
-| Unique repos contributed to | **116** |
+| Total PRs logged | **117** |
+| Unique repos contributed to | **117** |
 | Merged | **20** |
-| Open | **93** |
+| Open | **94** |
 | Closed (unmerged) | **3** |
 | Skipped candidates logged | 149 |
-| Excluded repos | 184 |
+| Excluded repos | 185 |
 
 ## Recent PRs (latest 30)
 
 | State | Repo | PR | Title |
 |---|---|---|---|
+| `OPEN` | `objectstack-ai/objectstack` | [#45939](https://github.com/objectstack-ai/objectstack/pull/45939) | fix(automation): keep stable hash and policy link parameters out of signatures |
 | `OPEN` | `lexfrei/cloudflare-tunnel-gateway-controller` | [#1207](https://github.com/lexfrei/cloudflare-tunnel-gateway-controller/pull/1207) | fix(proxy): isolate listeners across Gateways on one data plane |
 | `OPEN` | `yinweinidongle/screen-picture-demo` | [#55](https://github.com/yinweinidongle/screen-picture-demo/pull/55) | docs(wind): document demo data fields and units |
 | `OPEN` | `AfiliKod/vip90-bet-core` | [#156](https://github.com/AfiliKod/vip90-bet-core/pull/156) | docs(product): add freshness convention and verification log to Known Limitation |
@@ -49,4 +50,3 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 | `OPEN` | `tomo-chan/panemux` | [#664](https://github.com/tomo-chan/panemux/pull/664) | test: make login shell rc fixture independent of sh implementation |
 | `OPEN` | `mclemenceau/ubuntu-agentic-ftbfs` | [#19](https://github.com/mclemenceau/ubuntu-agentic-ftbfs/pull/19) | Builds: clean up a chroot killed before Unpacking |
 | `MERGED` | `WingedGuardian/GENesis-AGI` | [#6065](https://github.com/WingedGuardian/GENesis-AGI/pull/6065) | fix: qualify Tailscale installed message after partial write |
-| `MERGED` | `bedah-kym/kazi-core` | [#558](https://github.com/bedah-kym/kazi-core/pull/558) | fix(reminders): mark stale commitments missed instead of late |
