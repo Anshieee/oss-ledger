@@ -1,6 +1,6 @@
 # OSS Contributions Ledger (`Anshieee/oss-ledger`)
 
-Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-26 10:57 UTC`.
+Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-26 10:58 UTC`.
 
 > Public data only — no local paths, tokens, or secrets are stored here.
 
@@ -8,18 +8,19 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 
 | Metric | Count |
 |---|---:|
-| Total PRs logged | **119** |
-| Unique repos contributed to | **119** |
+| Total PRs logged | **120** |
+| Unique repos contributed to | **120** |
 | Merged | **20** |
-| Open | **96** |
+| Open | **97** |
 | Closed (unmerged) | **3** |
 | Skipped candidates logged | 155 |
-| Excluded repos | 187 |
+| Excluded repos | 188 |
 
 ## Recent PRs (latest 30)
 
 | State | Repo | PR | Title |
 |---|---|---|---|
+| `OPEN` | `sujalmallick/pqc-migration-skill` | [#346](https://github.com/sujalmallick/pqc-migration-skill/pull/346) | fix(cbom): tighten pqc_ready checks and harden lockfile parsing |
 | `OPEN` | `genome-spy/genome-spy` | [#1018](https://github.com/genome-spy/genome-spy/pull/1018) | fix(core): normalize missing BigBed custom text fields |
 | `OPEN` | `saksham10arora-dotcom/ecx` | [#277](https://github.com/saksham10arora-dotcom/ecx/pull/277) | Block remaining diskutil erase commands in guard |
 | `OPEN` | `objectstack-ai/objectstack` | [#45939](https://github.com/objectstack-ai/objectstack/pull/45939) | fix(automation): keep stable hash and policy link parameters out of signatures |
@@ -49,4 +50,3 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 | `OPEN` | `yash10019coder/JOB-BORG` | [#146](https://github.com/yash10019coder/JOB-BORG/pull/146) | fix(locations): bail on conflicting country-first dash segments |
 | `OPEN` | `mertkayacs/jevalt` | [#81](https://github.com/mertkayacs/jevalt/pull/81) | fix: point model and dataset references at the eschatia labs repositories |
 | `OPEN` | `fredaime/sayfirst-control-plane` | [#35](https://github.com/fredaime/sayfirst-control-plane/pull/35) | fix(control-plane): refuse status when installed contract files are gone |
-| `OPEN` | `tomo-chan/panemux` | [#664](https://github.com/tomo-chan/panemux/pull/664) | test: make login shell rc fixture independent of sh implementation |

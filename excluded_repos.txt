@@ -161,6 +161,7 @@ STGime/euroback
 stokaro/ptah
 study8677/ai-status-hub
 study8677/ai-video-drama
+sujalmallick/pqc-migration-skill
 SVG-Edit/svgedit
 Swetrix/swetrix
 tagben/forgemesh
