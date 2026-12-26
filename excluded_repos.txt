@@ -36,6 +36,7 @@ burnash/gspread
 caarlos0/env
 chrischarli/ci-bloat-guard
 ClayMichael2004/apinot
+clean09/segue-mixer
 commaai/openpilot
 crisptech/packport
 crisptech/pixport
