@@ -1,6 +1,6 @@
 # OSS Contributions Ledger (`Anshieee/oss-ledger`)
 
-Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-26 20:42 UTC`.
+Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-26 21:50 UTC`.
 
 > Public data only — no local paths, tokens, or secrets are stored here.
 
@@ -8,18 +8,20 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 
 | Metric | Count |
 |---|---:|
-| Total PRs logged | **150** |
-| Unique repos contributed to | **150** |
+| Total PRs logged | **152** |
+| Unique repos contributed to | **152** |
 | Merged | **20** |
-| Open | **127** |
+| Open | **129** |
 | Closed (unmerged) | **3** |
 | Skipped candidates logged | 176 |
-| Excluded repos | 218 |
+| Excluded repos | 220 |
 
 ## Recent PRs (latest 30)
 
 | State | Repo | PR | Title |
 |---|---|---|---|
+| `OPEN` | `ptadigi/Telegram-Drive-Mount` | [#39](https://github.com/ptadigi/Telegram-Drive-Mount/pull/39) | test: add unit tests for internal/auth and internal/users |
+| `OPEN` | `duskgrass/duskgrass` | [#7](https://github.com/duskgrass/duskgrass/pull/7) | fix: show Firefox and Thunderbird marks by window name |
 | `OPEN` | `The-Pulse-Engine/Empty-Pockets` | [#20](https://github.com/The-Pulse-Engine/Empty-Pockets/pull/20) | gif: add the GIF handler |
 | `OPEN` | `lijunzh/hunch` | [#466](https://github.com/lijunzh/hunch/pull/466) | feat(rules): recognize CR as Crunchyroll streaming service |
 | `OPEN` | `clean09/segue-mixer` | [#25](https://github.com/clean09/segue-mixer/pull/25) | fix(cli): compare output and input files by device/inode |
@@ -48,5 +50,3 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 | `OPEN` | `Aaqibhafeezkhan/NoCodeComments` | [#168](https://github.com/Aaqibhafeezkhan/NoCodeComments/pull/168) | feat(language): handle fixed-format COBOL comment records |
 | `OPEN` | `springfall2008/batpred` | [#7024](https://github.com/springfall2008/batpred/pull/7024) | fix(web): escape Home Assistant names and units in the classic charts and contro |
 | `OPEN` | `dusan-maintains/oss-maintenance-log` | [#8](https://github.com/dusan-maintains/oss-maintenance-log/pull/8) | feat(cli): detect monorepo workspaces and scan all package.json files |
-| `OPEN` | `JoahanMorales/upiixia-agentic-kit` | [#462](https://github.com/JoahanMorales/upiixia-agentic-kit/pull/462) | fix: publish start_once locks atomically with their mark |
-| `OPEN` | `omerdeb/computer-use-linux` | [#220](https://github.com/omerdeb/computer-use-linux/pull/220) | test(site): add landing page build integrity checks |

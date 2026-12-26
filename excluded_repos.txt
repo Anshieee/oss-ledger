@@ -50,6 +50,7 @@ dtrifiro/pytest-fzf
 Dukotah/hv
 Dumhouse/clavis
 dusan-maintains/oss-maintenance-log
+duskgrass/duskgrass
 EJRyan89/coding-agent-skills
 engram-agents/engram
 esploro-group/autoxgb
@@ -152,6 +153,7 @@ priompt/priompt
 Project-OSRM/osrm-text-instructions
 projectsveltos/addon-controller
 provlift/provlift
+ptadigi/Telegram-Drive-Mount
 python-pendulum/pendulum
 radiantearth/stac-spec
 rafifmsn/celerum
