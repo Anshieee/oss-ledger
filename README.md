@@ -1,6 +1,6 @@
 # OSS Contributions Ledger (`Anshieee/oss-ledger`)
 
-Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-26 10:18 UTC`.
+Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-26 10:28 UTC`.
 
 > Public data only — no local paths, tokens, or secrets are stored here.
 
@@ -13,7 +13,7 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 | Merged | **20** |
 | Open | **89** |
 | Closed (unmerged) | **3** |
-| Skipped candidates logged | 140 |
+| Skipped candidates logged | 146 |
 | Excluded repos | 180 |
 
 ## Recent PRs (latest 30)
