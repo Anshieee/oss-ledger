@@ -1,6 +1,6 @@
 # OSS Contributions Ledger (`Anshieee/oss-ledger`)
 
-Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-26 21:50 UTC`.
+Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-26 22:01 UTC`.
 
 > Public data only — no local paths, tokens, or secrets are stored here.
 
@@ -8,18 +8,19 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 
 | Metric | Count |
 |---|---:|
-| Total PRs logged | **152** |
-| Unique repos contributed to | **152** |
+| Total PRs logged | **153** |
+| Unique repos contributed to | **153** |
 | Merged | **20** |
-| Open | **129** |
+| Open | **130** |
 | Closed (unmerged) | **3** |
-| Skipped candidates logged | 176 |
-| Excluded repos | 220 |
+| Skipped candidates logged | 180 |
+| Excluded repos | 221 |
 
 ## Recent PRs (latest 30)
 
 | State | Repo | PR | Title |
 |---|---|---|---|
+| `OPEN` | `NAMAN-VERMA-02/agentreplay` | [#22](https://github.com/NAMAN-VERMA-02/agentreplay/pull/22) | fix: kill process tree when agent timeout fires |
 | `OPEN` | `ptadigi/Telegram-Drive-Mount` | [#39](https://github.com/ptadigi/Telegram-Drive-Mount/pull/39) | test: add unit tests for internal/auth and internal/users |
 | `OPEN` | `duskgrass/duskgrass` | [#7](https://github.com/duskgrass/duskgrass/pull/7) | fix: show Firefox and Thunderbird marks by window name |
 | `OPEN` | `The-Pulse-Engine/Empty-Pockets` | [#20](https://github.com/The-Pulse-Engine/Empty-Pockets/pull/20) | gif: add the GIF handler |
@@ -49,4 +50,3 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 | `OPEN` | `UiPath/uipath-python` | [#2139](https://github.com/UiPath/uipath-python/pull/2139) | fix(cli): keep entry point uniqueId stable across uipath init runs |
 | `OPEN` | `Aaqibhafeezkhan/NoCodeComments` | [#168](https://github.com/Aaqibhafeezkhan/NoCodeComments/pull/168) | feat(language): handle fixed-format COBOL comment records |
 | `OPEN` | `springfall2008/batpred` | [#7024](https://github.com/springfall2008/batpred/pull/7024) | fix(web): escape Home Assistant names and units in the classic charts and contro |
-| `OPEN` | `dusan-maintains/oss-maintenance-log` | [#8](https://github.com/dusan-maintains/oss-maintenance-log/pull/8) | feat(cli): detect monorepo workspaces and scan all package.json files |
