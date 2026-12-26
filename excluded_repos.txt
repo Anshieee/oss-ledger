@@ -37,6 +37,7 @@ commaai/openpilot
 crisptech/packport
 crisptech/pixport
 cuga-project/cuga-apps
+d-kavinraja/openbridge
 datallmhub/ragctl
 docling-project/docling
 doobidoo/mcp-memory-service
