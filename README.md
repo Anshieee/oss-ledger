@@ -1,6 +1,6 @@
 # OSS Contributions Ledger (`Anshieee/oss-ledger`)
 
-Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-26 15:12 UTC`.
+Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-26 15:18 UTC`.
 
 > Public data only — no local paths, tokens, or secrets are stored here.
 
@@ -8,18 +8,19 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 
 | Metric | Count |
 |---|---:|
-| Total PRs logged | **141** |
-| Unique repos contributed to | **141** |
+| Total PRs logged | **142** |
+| Unique repos contributed to | **142** |
 | Merged | **20** |
-| Open | **118** |
+| Open | **119** |
 | Closed (unmerged) | **3** |
 | Skipped candidates logged | 173 |
-| Excluded repos | 209 |
+| Excluded repos | 210 |
 
 ## Recent PRs (latest 30)
 
 | State | Repo | PR | Title |
 |---|---|---|---|
+| `OPEN` | `malkafen/sx` | [#581](https://github.com/malkafen/sx/pull/581) | fix: keep bad flag value intact when it contains " for " |
 | `OPEN` | `javierbits/repobeagle` | [#256](https://github.com/javierbits/repobeagle/pull/256) | ci: skip redundant non-required PR jobs |
 | `OPEN` | `Mermade/oas-kit` | [#656](https://github.com/Mermade/oas-kit/pull/656) | docs: expand CONTRIBUTING guidelines |
 | `OPEN` | `radiantearth/stac-spec` | [#1408](https://github.com/radiantearth/stac-spec/pull/1408) | docs: rename collection extents heading to extent |
@@ -49,4 +50,3 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 | `OPEN` | `yinweinidongle/screen-picture-demo` | [#55](https://github.com/yinweinidongle/screen-picture-demo/pull/55) | docs(wind): document demo data fields and units |
 | `OPEN` | `AfiliKod/vip90-bet-core` | [#156](https://github.com/AfiliKod/vip90-bet-core/pull/156) | docs(product): add freshness convention and verification log to Known Limitation |
 | `OPEN` | `getludic/ludic` | [#222](https://github.com/getludic/ludic/pull/222) | docs(skills): Document catalog CSS utilities |
-| `OPEN` | `openvibely/openvibely` | [#2506](https://github.com/openvibely/openvibely/pull/2506) | fix(output): honor status reasons containing balanced brackets |

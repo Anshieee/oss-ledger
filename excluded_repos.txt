@@ -97,6 +97,7 @@ Lin830326/phycord
 LinwoodDev/Butterfly
 Lzcwbcgs/AxonCode
 mac-s-g/react-json-view
+malkafen/sx
 malloydata/publisher
 maziyarpanahi/openmed
 mclemenceau/ubuntu-agentic-ftbfs
