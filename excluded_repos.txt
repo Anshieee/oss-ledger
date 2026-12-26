@@ -142,6 +142,7 @@ python-pendulum/pendulum
 rafifmsn/celerum
 raylsnetwork/Enygma
 react-page/react-page
+remotestorage/remotestorage.js
 ritz078/transform
 rivetsoft/apps
 rjenks/pf2e-mcp

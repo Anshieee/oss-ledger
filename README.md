@@ -1,6 +1,6 @@
 # OSS Contributions Ledger (`Anshieee/oss-ledger`)
 
-Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-26 12:07 UTC`.
+Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-26 12:20 UTC`.
 
 > Public data only — no local paths, tokens, or secrets are stored here.
 
@@ -8,18 +8,19 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 
 | Metric | Count |
 |---|---:|
-| Total PRs logged | **130** |
-| Unique repos contributed to | **130** |
+| Total PRs logged | **131** |
+| Unique repos contributed to | **131** |
 | Merged | **20** |
-| Open | **107** |
+| Open | **108** |
 | Closed (unmerged) | **3** |
 | Skipped candidates logged | 162 |
-| Excluded repos | 198 |
+| Excluded repos | 199 |
 
 ## Recent PRs (latest 30)
 
 | State | Repo | PR | Title |
 |---|---|---|---|
+| `OPEN` | `remotestorage/remotestorage.js` | [#1463](https://github.com/remotestorage/remotestorage.js/pull/1463) | Clear IndexedDB cache before deleting on disconnect |
 | `OPEN` | `awslabs/cli-agent-orchestrator` | [#2066](https://github.com/awslabs/cli-agent-orchestrator/pull/2066) | fix(terminals): close all of a caller's waits with the deferred-failure notice ( |
 | `OPEN` | `ext/semantic-release-lerna` | [#345](https://github.com/ext/semantic-release-lerna/pull/345) | feat: validate plugin options in verifyConditions |
 | `OPEN` | `mesa/mesa-examples` | [#596](https://github.com/mesa/mesa-examples/pull/596) | Start example apps with the model their controls show |
@@ -49,4 +50,3 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 | `OPEN` | `bonguynvan/tradecanvas` | [#624](https://github.com/bonguynvan/tradecanvas/pull/624) | docs: add troubleshooting note for an empty headless chart |
 | `OPEN` | `volcano-sh/agentcube` | [#663](https://github.com/volcano-sh/agentcube/pull/663) | picod: preserve fractional timeout duration in timeout message |
 | `OPEN` | `sethdford/shipwright` | [#9372](https://github.com/sethdford/shipwright/pull/9372) | fix(roi): reject --days values that are not whole numbers >= 1 |
-| `OPEN` | `open-gsd/gsd-core` | [#7653](https://github.com/open-gsd/gsd-core/pull/7653) | fix(#7527): accept --ws=<name> in workflow GSD_WS parsing |
