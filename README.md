@@ -1,6 +1,6 @@
 # OSS Contributions Ledger (`Anshieee/oss-ledger`)
 
-Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-26 11:17 UTC`.
+Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-26 11:19 UTC`.
 
 > Public data only — no local paths, tokens, or secrets are stored here.
 
@@ -8,18 +8,19 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 
 | Metric | Count |
 |---|---:|
-| Total PRs logged | **123** |
-| Unique repos contributed to | **123** |
+| Total PRs logged | **124** |
+| Unique repos contributed to | **124** |
 | Merged | **20** |
-| Open | **100** |
+| Open | **101** |
 | Closed (unmerged) | **3** |
 | Skipped candidates logged | 158 |
-| Excluded repos | 191 |
+| Excluded repos | 192 |
 
 ## Recent PRs (latest 30)
 
 | State | Repo | PR | Title |
 |---|---|---|---|
+| `OPEN` | `springfall2008/batpred` | [#7024](https://github.com/springfall2008/batpred/pull/7024) | fix(web): escape Home Assistant names and units in the classic charts and contro |
 | `OPEN` | `dusan-maintains/oss-maintenance-log` | [#8](https://github.com/dusan-maintains/oss-maintenance-log/pull/8) | feat(cli): detect monorepo workspaces and scan all package.json files |
 | `OPEN` | `JoahanMorales/upiixia-agentic-kit` | [#462](https://github.com/JoahanMorales/upiixia-agentic-kit/pull/462) | fix: publish start_once locks atomically with their mark |
 | `OPEN` | `omerdeb/computer-use-linux` | [#220](https://github.com/omerdeb/computer-use-linux/pull/220) | test(site): add landing page build integrity checks |
@@ -49,4 +50,3 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 | `OPEN` | `nikhilxsunder/cultivars-engine` | [#700](https://github.com/nikhilxsunder/cultivars-engine/pull/700) | fix: emit StabilityWarning at boundary fits and replace bare raises |
 | `CLOSED` | `Salk-Harnessing-Plants-Initiative/bloom` | [#1261](https://github.com/Salk-Harnessing-Plants-Initiative/bloom/pull/1261) | fix(bloomctl): word no-manifest reconciliation for all-fail stage-in |
 | `OPEN` | `HeshamFS/materials-simulation-skills` | [#26](https://github.com/HeshamFS/materials-simulation-skills/pull/26) | Add OPTIMADE/NOMAD/Materials Project export and read-back to fair-simulation-pac |
-| `OPEN` | `oLucasAguilar/tuya-beacon-linux` | [#2](https://github.com/oLucasAguilar/tuya-beacon-linux/pull/2) | Support multiple lamps by name (CLI, daemon, GNOME menu) |

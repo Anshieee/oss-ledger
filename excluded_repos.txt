@@ -158,6 +158,7 @@ smarr/ReBench
 snowops-oss/snowopslabs
 spiritix/lada-cache
 spockframework/spock
+springfall2008/batpred
 srpadmanabhuni/agentest
 stackql/stackql
 STGime/euroback
