@@ -1,6 +1,6 @@
 # OSS Contributions Ledger (`Anshieee/oss-ledger`)
 
-Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-26 11:58 UTC`.
+Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-26 12:07 UTC`.
 
 > Public data only — no local paths, tokens, or secrets are stored here.
 
@@ -8,18 +8,19 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 
 | Metric | Count |
 |---|---:|
-| Total PRs logged | **129** |
-| Unique repos contributed to | **129** |
+| Total PRs logged | **130** |
+| Unique repos contributed to | **130** |
 | Merged | **20** |
-| Open | **106** |
+| Open | **107** |
 | Closed (unmerged) | **3** |
 | Skipped candidates logged | 162 |
-| Excluded repos | 197 |
+| Excluded repos | 198 |
 
 ## Recent PRs (latest 30)
 
 | State | Repo | PR | Title |
 |---|---|---|---|
+| `OPEN` | `awslabs/cli-agent-orchestrator` | [#2066](https://github.com/awslabs/cli-agent-orchestrator/pull/2066) | fix(terminals): close all of a caller's waits with the deferred-failure notice ( |
 | `OPEN` | `ext/semantic-release-lerna` | [#345](https://github.com/ext/semantic-release-lerna/pull/345) | feat: validate plugin options in verifyConditions |
 | `OPEN` | `mesa/mesa-examples` | [#596](https://github.com/mesa/mesa-examples/pull/596) | Start example apps with the model their controls show |
 | `OPEN` | `Project-OSRM/osrm-text-instructions` | [#393](https://github.com/Project-OSRM/osrm-text-instructions/pull/393) | Fix continue, end of road, fork, merge, new name relying on default modifier |
@@ -49,4 +50,3 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 | `OPEN` | `volcano-sh/agentcube` | [#663](https://github.com/volcano-sh/agentcube/pull/663) | picod: preserve fractional timeout duration in timeout message |
 | `OPEN` | `sethdford/shipwright` | [#9372](https://github.com/sethdford/shipwright/pull/9372) | fix(roi): reject --days values that are not whole numbers >= 1 |
 | `OPEN` | `open-gsd/gsd-core` | [#7653](https://github.com/open-gsd/gsd-core/pull/7653) | fix(#7527): accept --ws=<name> in workflow GSD_WS parsing |
-| `OPEN` | `tagben/forgemesh` | [#7](https://github.com/tagben/forgemesh/pull/7) | Support PostgreSQL as a source database |

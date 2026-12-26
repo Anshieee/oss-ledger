@@ -23,6 +23,7 @@ AshhKetchup/kubectl-relay
 ashupednekar/litefunctions
 AstralSightStudios/AstroBox-Repo
 aws-samples/sample-amazon-connect-posture-assessment
+awslabs/cli-agent-orchestrator
 Axarva/dotfiles-2.0
 bedah-kym/kazi-core
 bonguynvan/tradecanvas
