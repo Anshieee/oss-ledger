@@ -124,6 +124,7 @@ open-gsd/gsd-core
 OpenDataEnsemble/ode
 opensourcedragon/cli-compat
 openvibely/openvibely
+openwhyd/openwhyd
 OthmaneBlial/FreeComputerUse
 ozkanerbatuhan/assistant-os
 ozkanerbatuhan/whisperkey
@@ -157,6 +158,7 @@ Salk-Harnessing-Plants-Initiative/bloom
 scipopt/PySCIPOpt
 seifheakal/blue-harness
 select-db/select
+ServeRest/ServeRest
 sethdford/shipwright
 SeyZ/jsonapi-serializer
 SHUKE-LABS/agent-quota-gateway

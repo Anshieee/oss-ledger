@@ -1,6 +1,6 @@
 # OSS Contributions Ledger (`Anshieee/oss-ledger`)
 
-Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-26 13:07 UTC`.
+Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-26 13:20 UTC`.
 
 > Public data only — no local paths, tokens, or secrets are stored here.
 
@@ -8,18 +8,20 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 
 | Metric | Count |
 |---|---:|
-| Total PRs logged | **135** |
-| Unique repos contributed to | **135** |
+| Total PRs logged | **137** |
+| Unique repos contributed to | **137** |
 | Merged | **20** |
-| Open | **112** |
+| Open | **114** |
 | Closed (unmerged) | **3** |
-| Skipped candidates logged | 168 |
-| Excluded repos | 203 |
+| Skipped candidates logged | 170 |
+| Excluded repos | 205 |
 
 ## Recent PRs (latest 30)
 
 | State | Repo | PR | Title |
 |---|---|---|---|
+| `OPEN` | `openwhyd/openwhyd` | [#1029](https://github.com/openwhyd/openwhyd/pull/1029) | fix(email): handle non-JSON MailerSend error responses |
+| `OPEN` | `ServeRest/ServeRest` | [#667](https://github.com/ServeRest/ServeRest/pull/667) | fix: tirar email e senha do payload do token JWT |
 | `OPEN` | `Kitware/vtk-js` | [#3842](https://github.com/Kitware/vtk-js/pull/3842) | feat(Cell): consolidate intersectWithLine signature |
 | `OPEN` | `WordPress/wordpress-playground` | [#5024](https://github.com/WordPress/wordpress-playground/pull/5024) | [MCP] Read site info on scoped multisites |
 | `OPEN` | `SabakiHQ/Sabaki` | [#1162](https://github.com/SabakiHQ/Sabaki/pull/1162) | Ignore setup/edit nodes when numbering moves |
@@ -48,5 +50,3 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 | `OPEN` | `Nauro-AI/nauro` | [#916](https://github.com/Nauro-AI/nauro/pull/916) | fix(graph): render closed left-margin fenced code blocks in decision bodies |
 | `OPEN` | `Kuldeeep18/LeadOrbit` | [#937](https://github.com/Kuldeeep18/LeadOrbit/pull/937) | fix(frontend): cap shortcuts retries, default missing roles to MEMBER, and avoid |
 | `OPEN` | `rivetsoft/apps` | [#861](https://github.com/rivetsoft/apps/pull/861) | Rivet Look and Rivet Term: use American spelling in descriptions and comments |
-| `OPEN` | `Anatomik5/codetovideo` | [#56](https://github.com/Anatomik5/codetovideo/pull/56) | docs: add run report guidance example (#53) |
-| `OPEN` | `fahmeddd/radarbench` | [#33](https://github.com/fahmeddd/radarbench/pull/33) | docs: add beginner glossary of radar terms |
