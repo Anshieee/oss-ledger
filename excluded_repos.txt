@@ -96,6 +96,7 @@ kush0o7/Redline-Agent-Safety-Eval
 langgenius/dify
 lexfrei/cloudflare-tunnel-gateway-controller
 libratbag/libratbag
+lijunzh/hunch
 likhitha827/MDC-Audit
 Lin830326/phycord
 LinwoodDev/Butterfly
