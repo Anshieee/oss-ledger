@@ -1,6 +1,6 @@
 # OSS Contributions Ledger (`Anshieee/oss-ledger`)
 
-Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-26 15:59 UTC`.
+Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-26 20:42 UTC`.
 
 > Public data only — no local paths, tokens, or secrets are stored here.
 
@@ -8,18 +8,19 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 
 | Metric | Count |
 |---|---:|
-| Total PRs logged | **149** |
-| Unique repos contributed to | **149** |
+| Total PRs logged | **150** |
+| Unique repos contributed to | **150** |
 | Merged | **20** |
-| Open | **126** |
+| Open | **127** |
 | Closed (unmerged) | **3** |
-| Skipped candidates logged | 175 |
-| Excluded repos | 217 |
+| Skipped candidates logged | 176 |
+| Excluded repos | 218 |
 
 ## Recent PRs (latest 30)
 
 | State | Repo | PR | Title |
 |---|---|---|---|
+| `OPEN` | `The-Pulse-Engine/Empty-Pockets` | [#20](https://github.com/The-Pulse-Engine/Empty-Pockets/pull/20) | gif: add the GIF handler |
 | `OPEN` | `lijunzh/hunch` | [#466](https://github.com/lijunzh/hunch/pull/466) | feat(rules): recognize CR as Crunchyroll streaming service |
 | `OPEN` | `clean09/segue-mixer` | [#25](https://github.com/clean09/segue-mixer/pull/25) | fix(cli): compare output and input files by device/inode |
 | `OPEN` | `msoedov/mesa` | [#51](https://github.com/msoedov/mesa/pull/51) | feat: add mesa worktrees list and prune command |
@@ -49,4 +50,3 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 | `OPEN` | `dusan-maintains/oss-maintenance-log` | [#8](https://github.com/dusan-maintains/oss-maintenance-log/pull/8) | feat(cli): detect monorepo workspaces and scan all package.json files |
 | `OPEN` | `JoahanMorales/upiixia-agentic-kit` | [#462](https://github.com/JoahanMorales/upiixia-agentic-kit/pull/462) | fix: publish start_once locks atomically with their mark |
 | `OPEN` | `omerdeb/computer-use-linux` | [#220](https://github.com/omerdeb/computer-use-linux/pull/220) | test(site): add landing page build integrity checks |
-| `OPEN` | `sujalmallick/pqc-migration-skill` | [#346](https://github.com/sujalmallick/pqc-migration-skill/pull/346) | fix(cbom): tighten pqc_ready checks and harden lockfile parsing |
