@@ -193,6 +193,7 @@ waqas-rashid1/agent-tape
 WingedGuardian/GENesis-AGI
 WLAN-Pi/wlanpi-profiler
 Wode44398/bridge
+WordPress/wordpress-playground
 xorbitsai/inference
 Xylos-Labs/agent-memory-mini
 yash10019coder/JOB-BORG
