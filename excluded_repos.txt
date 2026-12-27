@@ -196,6 +196,7 @@ radiantearth/stac-spec
 rafifmsn/celerum
 raylsnetwork/Enygma
 react-page/react-page
+ReeceHarding/agent-skills
 remotestorage/remotestorage.js
 rifkyputra/worldkit
 ritz078/transform

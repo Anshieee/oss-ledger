@@ -1,6 +1,6 @@
 # OSS Contributions Ledger (`Anshieee/oss-ledger`)
 
-Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-27 07:12 UTC`.
+Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-27 07:14 UTC`.
 
 > Public data only — no local paths, tokens, or secrets are stored here.
 
@@ -8,18 +8,19 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 
 | Metric | Count |
 |---|---:|
-| Total PRs logged | **203** |
-| Unique repos contributed to | **199** |
+| Total PRs logged | **204** |
+| Unique repos contributed to | **200** |
 | Merged | **37** |
-| Open | **156** |
+| Open | **157** |
 | Closed (unmerged) | **10** |
 | Skipped candidates logged | 180 |
-| Excluded repos | 267 |
+| Excluded repos | 268 |
 
 ## Recent PRs (latest 30)
 
 | State | Repo | PR | Title |
 |---|---|---|---|
+| `OPEN` | `ReeceHarding/agent-skills` | [#97](https://github.com/ReeceHarding/agent-skills/pull/97) | fix: keep relative PYTHON working across test directories |
 | `OPEN` | `jfillman/clearance` | [#807](https://github.com/jfillman/clearance/pull/807) | cli: warn when --all stops at 2000-item cap |
 | `OPEN` | `himanshu748/omnidev` | [#57](https://github.com/himanshu748/omnidev/pull/57) | fix(macos): enforce Vision Lab image size limit before read |
 | `OPEN` | `mxsm/iEvolve` | [#204](https://github.com/mxsm/iEvolve/pull/204) | [ISSUE #153] (docs) Link READMEs to CLI and desktop setup guides |
@@ -49,4 +50,3 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 | `OPEN` | `Uhudsavasindankacanokcu2/unleak` | [#5](https://github.com/Uhudsavasindankacanokcu2/unleak/pull/5) | fix(detect): mask JSON-escaped GCP service account PEM blocks |
 | `OPEN` | `atomantic/solistation` | [#434](https://github.com/atomantic/solistation/pull/434) | fix: remove unused leftover fields and helpers |
 | `OPEN` | `fatihuzuntas/one-anything` | [#12](https://github.com/fatihuzuntas/one-anything/pull/12) | Add select step for choosing an option in a <select> |
-| `OPEN` | `kc975/video-diff` | [#8](https://github.com/kc975/video-diff/pull/8) | Read MKV and WebM files without a stated length |
