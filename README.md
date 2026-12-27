@@ -1,6 +1,6 @@
 # OSS Contributions Ledger (`Anshieee/oss-ledger`)
 
-Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-27 05:04 UTC`.
+Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-27 05:21 UTC`.
 
 > Public data only — no local paths, tokens, or secrets are stored here.
 
@@ -8,18 +8,30 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 
 | Metric | Count |
 |---|---:|
-| Total PRs logged | **182** |
-| Unique repos contributed to | **178** |
+| Total PRs logged | **194** |
+| Unique repos contributed to | **190** |
 | Merged | **37** |
-| Open | **135** |
+| Open | **147** |
 | Closed (unmerged) | **10** |
 | Skipped candidates logged | 180 |
-| Excluded repos | 246 |
+| Excluded repos | 258 |
 
 ## Recent PRs (latest 30)
 
 | State | Repo | PR | Title |
 |---|---|---|---|
+| `OPEN` | `YoyoJesus/ResumeSmith` | [#107](https://github.com/YoyoJesus/ResumeSmith/pull/107) | fix(skills): keep categoryless skills in PDF output |
+| `OPEN` | `mertkayacs/ultramod` | [#112](https://github.com/mertkayacs/ultramod/pull/112) | test: add Claude 2.1.358 to CI and run plugin tests from temp dir |
+| `OPEN` | `Echolonius/testwash` | [#31](https://github.com/Echolonius/testwash/pull/31) | ci: automate npm, PyPI, and MCP Registry publishing |
+| `OPEN` | `rifkyputra/worldkit` | [#22](https://github.com/rifkyputra/worldkit/pull/22) | fix(entities): emit app removal once |
+| `OPEN` | `brishabkc24/interview-commons` | [#36](https://github.com/brishabkc24/interview-commons/pull/36) | Fix RTL direction in question, saved, practice, and search views |
+| `OPEN` | `xdfkenny/xdfkenny-Modules` | [#15](https://github.com/xdfkenny/xdfkenny-Modules/pull/15) | fix(animesfhd): align registry manifestUrl with template alias |
+| `OPEN` | `24f3004979/ganitchakshu` | [#4](https://github.com/24f3004979/ganitchakshu/pull/4) | Add visualization utility |
+| `OPEN` | `BinaryBaconLabs/todo-app` | [#83](https://github.com/BinaryBaconLabs/todo-app/pull/83) | feat: show search match count |
+| `OPEN` | `ohi07/LaTeXuno` | [#16](https://github.com/ohi07/LaTeXuno/pull/16) | Doctor: show actionable glyph guidance before details |
+| `OPEN` | `zz-plant/tear-health` | [#8](https://github.com/zz-plant/tear-health/pull/8) | feat(launch): add 9:16 vertical launch film cut |
+| `OPEN` | `hackinglabs-stack/proziphl` | [#25](https://github.com/hackinglabs-stack/proziphl/pull/25) | Test archive opening in Fedora RPM smoke test |
+| `OPEN` | `brishabkc24/devperks-map` | [#23](https://github.com/brishabkc24/devperks-map/pull/23) | Let links.py check only named offers |
 | `OPEN` | `aamirtechs/monday-board-doctor` | [#6](https://github.com/aamirtechs/monday-board-doctor/pull/6) | Add --encoding flag for non-UTF-8 CSV exports |
 | `OPEN` | `poaspergillus/soroban-events` | [#53](https://github.com/poaspergillus/soroban-events/pull/53) | feat: add SEP-41 token event preset decoder |
 | `OPEN` | `kapoorlabs/kiara-site-search` | [#6](https://github.com/kapoorlabs/kiara-site-search/pull/6) | Add --version flag to CLIs |
@@ -38,15 +50,3 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 | `OPEN` | `hjun1052/skyline-map` | [#132](https://github.com/hjun1052/skyline-map/pull/132) | Add Russian translation of the city map guide |
 | `OPEN` | `hjun1052/skyline-map` | [#131](https://github.com/hjun1052/skyline-map/pull/131) | Add Japanese (ja) locale support |
 | `OPEN` | `bobhaotian/RAG-Crucible---Security-Reliability-Evaluation-Platform-for-RAG` | [#90](https://github.com/bobhaotian/RAG-Crucible---Security-Reliability-Evaluation-Platform-for-RAG/pull/90) | docs: document measured corpus scale and memory growth |
-| `OPEN` | `hannahro15/Musical-Match-Saga` | [#743](https://github.com/hannahro15/Musical-Match-Saga/pull/743) | test: add responsive style rule coverage |
-| `OPEN` | `Aaqibhafeezkhan/CMS-Microfrontend` | [#34](https://github.com/Aaqibhafeezkhan/CMS-Microfrontend/pull/34) | fix(media): add download action for local media assets |
-| `OPEN` | `EschatiaLabs/Deixis` | [#125](https://github.com/EschatiaLabs/Deixis/pull/125) | Restore Minefield guidance after a flag toggle |
-| `OPEN` | `abderaouf-haneche/advanced-rust-calculator-presentation` | [#6](https://github.com/abderaouf-haneche/advanced-rust-calculator-presentation/pull/6) | Fix Try nav highlight when active on desktop |
-| `OPEN` | `diasso-dev/diasso-scan` | [#83](https://github.com/diasso-dev/diasso-scan/pull/83) | fix(scanner): detect xAI via @grok/sdk and api.grok.com |
-| `OPEN` | `Aaqibhafeezkhan/DeenTime` | [#145](https://github.com/Aaqibhafeezkhan/DeenTime/pull/145) | test(reminders): cover prayer scheduling across DST transitions |
-| `OPEN` | `bobhaotian/RAG-Crucible---Security-Reliability-Evaluation-Platform-for-RAG` | [#89](https://github.com/bobhaotian/RAG-Crucible---Security-Reliability-Evaluation-Platform-for-RAG/pull/89) | feat(cli): add validate command for spec pre-run checks |
-| `OPEN` | `TMHSDigital/GH-Arcade` | [#264](https://github.com/TMHSDigital/GH-Arcade/pull/264) | Fix sympathetic charge blast radius for touching enemies |
-| `OPEN` | `mrinaalr/CaseLinker` | [#182](https://github.com/mrinaalr/CaseLinker/pull/182) | Handle missing CLI inputs and missing graph ids |
-| `OPEN` | `EschatiaLabs/reevesagents` | [#769](https://github.com/EschatiaLabs/reevesagents/pull/769) | fix: resolve preset actions by stored preset name |
-| `OPEN` | `celoramos/Code-Scope` | [#41](https://github.com/celoramos/Code-Scope/pull/41) | fix: classify wrong-argument-count errors |
-| `OPEN` | `NAMAN-VERMA-02/agentreplay` | [#22](https://github.com/NAMAN-VERMA-02/agentreplay/pull/22) | fix: kill process tree when agent timeout fires |
