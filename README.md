@@ -1,6 +1,6 @@
 # OSS Contributions Ledger (`Anshieee/oss-ledger`)
 
-Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-27 04:34 UTC`.
+Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-27 04:35 UTC`.
 
 > Public data only — no local paths, tokens, or secrets are stored here.
 
@@ -8,18 +8,20 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 
 | Metric | Count |
 |---|---:|
-| Total PRs logged | **178** |
-| Unique repos contributed to | **175** |
+| Total PRs logged | **180** |
+| Unique repos contributed to | **177** |
 | Merged | **37** |
-| Open | **131** |
+| Open | **133** |
 | Closed (unmerged) | **10** |
 | Skipped candidates logged | 180 |
-| Excluded repos | 243 |
+| Excluded repos | 245 |
 
 ## Recent PRs (latest 30)
 
 | State | Repo | PR | Title |
 |---|---|---|---|
+| `OPEN` | `kapoorlabs/kiara-site-search` | [#6](https://github.com/kapoorlabs/kiara-site-search/pull/6) | Add --version flag to CLIs |
+| `OPEN` | `alissonlinneker/DataUrnas-BR` | [#59](https://github.com/alissonlinneker/DataUrnas-BR/pull/59) | fix: compare paper QR text with imgbu.dat character by character |
 | `OPEN` | `diasso-dev/diasso-scan` | [#84](https://github.com/diasso-dev/diasso-scan/pull/84) | Detect Perplexity's official Python and npm SDKs |
 | `OPEN` | `Uhudsavasindankacanokcu2/unleak` | [#5](https://github.com/Uhudsavasindankacanokcu2/unleak/pull/5) | fix(detect): mask JSON-escaped GCP service account PEM blocks |
 | `OPEN` | `atomantic/solistation` | [#434](https://github.com/atomantic/solistation/pull/434) | fix: remove unused leftover fields and helpers |
@@ -48,5 +50,3 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 | `OPEN` | `NAMAN-VERMA-02/agentreplay` | [#22](https://github.com/NAMAN-VERMA-02/agentreplay/pull/22) | fix: kill process tree when agent timeout fires |
 | `OPEN` | `ptadigi/Telegram-Drive-Mount` | [#39](https://github.com/ptadigi/Telegram-Drive-Mount/pull/39) | test: add unit tests for internal/auth and internal/users |
 | `OPEN` | `duskgrass/duskgrass` | [#7](https://github.com/duskgrass/duskgrass/pull/7) | fix: show Firefox and Thunderbird marks by window name |
-| `OPEN` | `The-Pulse-Engine/Empty-Pockets` | [#20](https://github.com/The-Pulse-Engine/Empty-Pockets/pull/20) | gif: add the GIF handler |
-| `MERGED` | `lijunzh/hunch` | [#466](https://github.com/lijunzh/hunch/pull/466) | feat(rules): recognize CR as Crunchyroll streaming service |

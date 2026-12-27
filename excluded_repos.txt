@@ -12,6 +12,7 @@ ActuallySeamless/Wheelshift
 adimalkar/quantserve
 AfiliKod/vip90-bet-core
 AidanWelch/OpenTrafficCamMap
+alissonlinneker/DataUrnas-BR
 amosblomqvist/learnharness
 Anatomik5/codetovideo
 AndreasWillibaldWeber/MarkTeX
@@ -103,6 +104,7 @@ JoahanMorales/upiixia-agentic-kit
 johanix/tdns
 jpochyla/psst
 jsverify/jsverify
+kapoorlabs/kiara-site-search
 kc975/video-diff
 Kitware/vtk-js
 Komet/MediaElch
