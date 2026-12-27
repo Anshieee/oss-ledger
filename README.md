@@ -1,6 +1,6 @@
 # OSS Contributions Ledger (`Anshieee/oss-ledger`)
 
-Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-27 05:21 UTC`.
+Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-27 07:12 UTC`.
 
 > Public data only — no local paths, tokens, or secrets are stored here.
 
@@ -8,18 +8,27 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 
 | Metric | Count |
 |---|---:|
-| Total PRs logged | **194** |
-| Unique repos contributed to | **190** |
+| Total PRs logged | **203** |
+| Unique repos contributed to | **199** |
 | Merged | **37** |
-| Open | **147** |
+| Open | **156** |
 | Closed (unmerged) | **10** |
 | Skipped candidates logged | 180 |
-| Excluded repos | 258 |
+| Excluded repos | 267 |
 
 ## Recent PRs (latest 30)
 
 | State | Repo | PR | Title |
 |---|---|---|---|
+| `OPEN` | `jfillman/clearance` | [#807](https://github.com/jfillman/clearance/pull/807) | cli: warn when --all stops at 2000-item cap |
+| `OPEN` | `himanshu748/omnidev` | [#57](https://github.com/himanshu748/omnidev/pull/57) | fix(macos): enforce Vision Lab image size limit before read |
+| `OPEN` | `mxsm/iEvolve` | [#204](https://github.com/mxsm/iEvolve/pull/204) | [ISSUE #153] (docs) Link READMEs to CLI and desktop setup guides |
+| `OPEN` | `Nox-HQ/nox` | [#1549](https://github.com/Nox-HQ/nox/pull/1549) | fix(data): ignore known SSH algorithm names in DATA-001 |
+| `OPEN` | `xiaoy-ovo/slopsieve` | [#6](https://github.com/xiaoy-ovo/slopsieve/pull/6) | Add localized AI Overview heading variants |
+| `OPEN` | `margbug01/MyDouyin` | [#1665](https://github.com/margbug01/MyDouyin/pull/1665) | fix(web): smooth scrolling danmaku on high-refresh displays |
+| `OPEN` | `arcticloud/dmtrigger` | [#20](https://github.com/arcticloud/dmtrigger/pull/20) | Add Spanish, Portuguese, and German stop words |
+| `OPEN` | `ipapadop/diavlos` | [#29](https://github.com/ipapadop/diavlos/pull/29) | feat: add GNU screen session backend |
+| `OPEN` | `zz-plant/clinical-calculation-evidence` | [#9](https://github.com/zz-plant/clinical-calculation-evidence/pull/9) | Add TypeScript conformance runner for vector suites |
 | `OPEN` | `YoyoJesus/ResumeSmith` | [#107](https://github.com/YoyoJesus/ResumeSmith/pull/107) | fix(skills): keep categoryless skills in PDF output |
 | `OPEN` | `mertkayacs/ultramod` | [#112](https://github.com/mertkayacs/ultramod/pull/112) | test: add Claude 2.1.358 to CI and run plugin tests from temp dir |
 | `OPEN` | `Echolonius/testwash` | [#31](https://github.com/Echolonius/testwash/pull/31) | ci: automate npm, PyPI, and MCP Registry publishing |
@@ -41,12 +50,3 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 | `OPEN` | `atomantic/solistation` | [#434](https://github.com/atomantic/solistation/pull/434) | fix: remove unused leftover fields and helpers |
 | `OPEN` | `fatihuzuntas/one-anything` | [#12](https://github.com/fatihuzuntas/one-anything/pull/12) | Add select step for choosing an option in a <select> |
 | `OPEN` | `kc975/video-diff` | [#8](https://github.com/kc975/video-diff/pull/8) | Read MKV and WebM files without a stated length |
-| `OPEN` | `ipto-ai/.github` | [#8](https://github.com/ipto-ai/.github/pull/8) | docs: add cross-project delivery walkthrough |
-| `OPEN` | `iannini25/open-security-agent` | [#105](https://github.com/iannini25/open-security-agent/pull/105) | test: add unit tests for host_evidence parsers |
-| `OPEN` | `poaspergillus/soroban-events` | [#52](https://github.com/poaspergillus/soroban-events/pull/52) | Add Docker image for CLI and GHCR publish workflow |
-| `OPEN` | `openslop/openslop` | [#1920](https://github.com/openslop/openslop/pull/1920) | fix(canvas): open New asset dialog from asset strip + |
-| `OPEN` | `Uhudsavasindankacanokcu2/unphone` | [#5](https://github.com/Uhudsavasindankacanokcu2/unphone/pull/5) | feat: add coredns blocklist export format |
-| `OPEN` | `Uhudsavasindankacanokcu2/airghost` | [#6](https://github.com/Uhudsavasindankacanokcu2/airghost/pull/6) | Discover HomeKit TXT metadata and classify camera categories |
-| `OPEN` | `hjun1052/skyline-map` | [#132](https://github.com/hjun1052/skyline-map/pull/132) | Add Russian translation of the city map guide |
-| `OPEN` | `hjun1052/skyline-map` | [#131](https://github.com/hjun1052/skyline-map/pull/131) | Add Japanese (ja) locale support |
-| `OPEN` | `bobhaotian/RAG-Crucible---Security-Reliability-Evaluation-Platform-for-RAG` | [#90](https://github.com/bobhaotian/RAG-Crucible---Security-Reliability-Evaluation-Platform-for-RAG/pull/90) | docs: document measured corpus scale and memory growth |

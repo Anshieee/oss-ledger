@@ -27,6 +27,7 @@ Anshieee/mjolnir
 AR-js-org/AR.js
 arachnys/cabot
 Archolith/menhir
+arcticloud/dmtrigger
 argus-zest/argus-mobile
 AshhKetchup/kubectl-relay
 ashupednekar/litefunctions
@@ -97,6 +98,7 @@ HeshamFS/materials-simulation-skills
 hfaran/piazza-api
 highflame-ai/zeroid
 himanshu5trpth/token-goblin
+himanshu748/omnidev
 hjun1052/skyline-map
 hvorragend/ha-blueprints
 iannini25/open-security-agent
@@ -104,9 +106,11 @@ ijun17/centralu
 inguardians/peirates
 integry/propr
 intent-driven-ai/garura
+ipapadop/diavlos
 ipto-ai/.github
 Jatinprajapati7869/wordtide
 javierbits/repobeagle
+jfillman/clearance
 JoahanMorales/upiixia-agentic-kit
 johanix/tdns
 jpochyla/psst
@@ -129,6 +133,7 @@ Lzcwbcgs/AxonCode
 mac-s-g/react-json-view
 malkafen/sx
 malloydata/publisher
+margbug01/MyDouyin
 maziyarpanahi/openmed
 mclemenceau/ubuntu-agentic-ftbfs
 Mermade/oas-kit
@@ -144,6 +149,7 @@ MMHJIALOL/tagda-timer
 mrinaalr/CaseLinker
 msoedov/mesa
 mstpd/mstpd
+mxsm/iEvolve
 myballast/ballast
 NAMAN-VERMA-02/agentreplay
 NAMAN-VERMA-02/wirecheck
@@ -154,6 +160,7 @@ neul-labs/stratafs
 nicktoumpelis/clocwork
 nikhilxsunder/cultivars-engine
 NotRequiem/VMAware
+Nox-HQ/nox
 objectstack-ai/objectstack
 ohi07/LaTeXuno
 oLucasAguilar/tuya-beacon-linux
@@ -248,6 +255,7 @@ WLAN-Pi/wlanpi-profiler
 Wode44398/bridge
 WordPress/wordpress-playground
 xdfkenny/xdfkenny-Modules
+xiaoy-ovo/slopsieve
 xorbitsai/inference
 Xylos-Labs/agent-memory-mini
 yash10019coder/JOB-BORG
@@ -255,4 +263,5 @@ yinweinidongle/screen-picture-demo
 Youssef-joe/SoldierDB
 YoyoJesus/ResumeSmith
 zanetworker/aimux
+zz-plant/clinical-calculation-evidence
 zz-plant/tear-health
