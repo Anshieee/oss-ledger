@@ -1,6 +1,6 @@
 # OSS Contributions Ledger (`Anshieee/oss-ledger`)
 
-Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-26 22:01 UTC`.
+Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-27 03:39 UTC`.
 
 > Public data only — no local paths, tokens, or secrets are stored here.
 
@@ -10,9 +10,9 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 |---|---:|
 | Total PRs logged | **153** |
 | Unique repos contributed to | **153** |
-| Merged | **20** |
-| Open | **130** |
-| Closed (unmerged) | **3** |
+| Merged | **37** |
+| Open | **106** |
+| Closed (unmerged) | **10** |
 | Skipped candidates logged | 180 |
 | Excluded repos | 221 |
 
@@ -24,29 +24,29 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 | `OPEN` | `ptadigi/Telegram-Drive-Mount` | [#39](https://github.com/ptadigi/Telegram-Drive-Mount/pull/39) | test: add unit tests for internal/auth and internal/users |
 | `OPEN` | `duskgrass/duskgrass` | [#7](https://github.com/duskgrass/duskgrass/pull/7) | fix: show Firefox and Thunderbird marks by window name |
 | `OPEN` | `The-Pulse-Engine/Empty-Pockets` | [#20](https://github.com/The-Pulse-Engine/Empty-Pockets/pull/20) | gif: add the GIF handler |
-| `OPEN` | `lijunzh/hunch` | [#466](https://github.com/lijunzh/hunch/pull/466) | feat(rules): recognize CR as Crunchyroll streaming service |
-| `OPEN` | `clean09/segue-mixer` | [#25](https://github.com/clean09/segue-mixer/pull/25) | fix(cli): compare output and input files by device/inode |
+| `MERGED` | `lijunzh/hunch` | [#466](https://github.com/lijunzh/hunch/pull/466) | feat(rules): recognize CR as Crunchyroll streaming service |
+| `MERGED` | `clean09/segue-mixer` | [#25](https://github.com/clean09/segue-mixer/pull/25) | fix(cli): compare output and input files by device/inode |
 | `OPEN` | `msoedov/mesa` | [#51](https://github.com/msoedov/mesa/pull/51) | feat: add mesa worktrees list and prune command |
-| `OPEN` | `Aaqibhafeezkhan/GameVault` | [#212](https://github.com/Aaqibhafeezkhan/GameVault/pull/212) | fix(sound): close AudioContext on useSound unmount |
-| `OPEN` | `haseeb786-code/portal-app` | [#138](https://github.com/haseeb786-code/portal-app/pull/138) | Sanitize backticks and brackets in Telegram margin alerts |
+| `MERGED` | `Aaqibhafeezkhan/GameVault` | [#212](https://github.com/Aaqibhafeezkhan/GameVault/pull/212) | fix(sound): close AudioContext on useSound unmount |
+| `MERGED` | `haseeb786-code/portal-app` | [#138](https://github.com/haseeb786-code/portal-app/pull/138) | Sanitize backticks and brackets in Telegram margin alerts |
 | `OPEN` | `PedValme/foreman` | [#191](https://github.com/PedValme/foreman/pull/191) | fix: read UTF-16 BOM text files for secret scanning |
-| `OPEN` | `aat19-06/EvalForge` | [#8](https://github.com/aat19-06/EvalForge/pull/8) | test: cover attempt budget violation in partial trace |
+| `MERGED` | `aat19-06/EvalForge` | [#8](https://github.com/aat19-06/EvalForge/pull/8) | test: cover attempt budget violation in partial trace |
 | `OPEN` | `malkafen/sx` | [#581](https://github.com/malkafen/sx/pull/581) | fix: keep bad flag value intact when it contains " for " |
-| `OPEN` | `javierbits/repobeagle` | [#256](https://github.com/javierbits/repobeagle/pull/256) | ci: skip redundant non-required PR jobs |
+| `MERGED` | `javierbits/repobeagle` | [#256](https://github.com/javierbits/repobeagle/pull/256) | ci: skip redundant non-required PR jobs |
 | `OPEN` | `Mermade/oas-kit` | [#656](https://github.com/Mermade/oas-kit/pull/656) | docs: expand CONTRIBUTING guidelines |
 | `OPEN` | `radiantearth/stac-spec` | [#1408](https://github.com/radiantearth/stac-spec/pull/1408) | docs: rename collection extents heading to extent |
-| `OPEN` | `AidanWelch/OpenTrafficCamMap` | [#32](https://github.com/AidanWelch/OpenTrafficCamMap/pull/32) | Migrate US state/province keys to ISO 3166-2 codes |
+| `CLOSED` | `AidanWelch/OpenTrafficCamMap` | [#32](https://github.com/AidanWelch/OpenTrafficCamMap/pull/32) | Migrate US state/province keys to ISO 3166-2 codes |
 | `OPEN` | `openwhyd/openwhyd` | [#1029](https://github.com/openwhyd/openwhyd/pull/1029) | fix(email): handle non-JSON MailerSend error responses |
 | `OPEN` | `ServeRest/ServeRest` | [#667](https://github.com/ServeRest/ServeRest/pull/667) | fix: tirar email e senha do payload do token JWT |
 | `OPEN` | `Kitware/vtk-js` | [#3842](https://github.com/Kitware/vtk-js/pull/3842) | feat(Cell): consolidate intersectWithLine signature |
 | `OPEN` | `WordPress/wordpress-playground` | [#5024](https://github.com/WordPress/wordpress-playground/pull/5024) | [MCP] Read site info on scoped multisites |
 | `OPEN` | `SabakiHQ/Sabaki` | [#1162](https://github.com/SabakiHQ/Sabaki/pull/1162) | Ignore setup/edit nodes when numbering moves |
-| `OPEN` | `d-kavinraja/openbridge` | [#225](https://github.com/d-kavinraja/openbridge/pull/225) | fix(proxy): preserve thinking/tool-choice/media translation fidelity |
+| `MERGED` | `d-kavinraja/openbridge` | [#225](https://github.com/d-kavinraja/openbridge/pull/225) | fix(proxy): preserve thinking/tool-choice/media translation fidelity |
 | `OPEN` | `remotestorage/remotestorage.js` | [#1463](https://github.com/remotestorage/remotestorage.js/pull/1463) | Clear IndexedDB cache before deleting on disconnect |
 | `OPEN` | `awslabs/cli-agent-orchestrator` | [#2066](https://github.com/awslabs/cli-agent-orchestrator/pull/2066) | fix(terminals): close all of a caller's waits with the deferred-failure notice ( |
-| `OPEN` | `ext/semantic-release-lerna` | [#345](https://github.com/ext/semantic-release-lerna/pull/345) | feat: validate plugin options in verifyConditions |
+| `MERGED` | `ext/semantic-release-lerna` | [#345](https://github.com/ext/semantic-release-lerna/pull/345) | feat: validate plugin options in verifyConditions |
 | `OPEN` | `mesa/mesa-examples` | [#596](https://github.com/mesa/mesa-examples/pull/596) | Start example apps with the model their controls show |
 | `OPEN` | `Project-OSRM/osrm-text-instructions` | [#393](https://github.com/Project-OSRM/osrm-text-instructions/pull/393) | Fix continue, end of road, fork, merge, new name relying on default modifier |
 | `OPEN` | `UiPath/uipath-python` | [#2139](https://github.com/UiPath/uipath-python/pull/2139) | fix(cli): keep entry point uniqueId stable across uipath init runs |
-| `OPEN` | `Aaqibhafeezkhan/NoCodeComments` | [#168](https://github.com/Aaqibhafeezkhan/NoCodeComments/pull/168) | feat(language): handle fixed-format COBOL comment records |
+| `MERGED` | `Aaqibhafeezkhan/NoCodeComments` | [#168](https://github.com/Aaqibhafeezkhan/NoCodeComments/pull/168) | feat(language): handle fixed-format COBOL comment records |
 | `OPEN` | `springfall2008/batpred` | [#7024](https://github.com/springfall2008/batpred/pull/7024) | fix(web): escape Home Assistant names and units in the classic charts and contro |
