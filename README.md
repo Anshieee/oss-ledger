@@ -1,6 +1,6 @@
 # OSS Contributions Ledger (`Anshieee/oss-ledger`)
 
-Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-27 04:29 UTC`.
+Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-27 04:31 UTC`.
 
 > Public data only — no local paths, tokens, or secrets are stored here.
 
@@ -8,18 +8,23 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 
 | Metric | Count |
 |---|---:|
-| Total PRs logged | **171** |
-| Unique repos contributed to | **169** |
+| Total PRs logged | **176** |
+| Unique repos contributed to | **174** |
 | Merged | **37** |
-| Open | **124** |
+| Open | **129** |
 | Closed (unmerged) | **10** |
 | Skipped candidates logged | 180 |
-| Excluded repos | 237 |
+| Excluded repos | 242 |
 
 ## Recent PRs (latest 30)
 
 | State | Repo | PR | Title |
 |---|---|---|---|
+| `OPEN` | `atomantic/solistation` | [#434](https://github.com/atomantic/solistation/pull/434) | fix: remove unused leftover fields and helpers |
+| `OPEN` | `fatihuzuntas/one-anything` | [#12](https://github.com/fatihuzuntas/one-anything/pull/12) | Add select step for choosing an option in a <select> |
+| `OPEN` | `kc975/video-diff` | [#8](https://github.com/kc975/video-diff/pull/8) | Read MKV and WebM files without a stated length |
+| `OPEN` | `ipto-ai/.github` | [#8](https://github.com/ipto-ai/.github/pull/8) | docs: add cross-project delivery walkthrough |
+| `OPEN` | `iannini25/open-security-agent` | [#105](https://github.com/iannini25/open-security-agent/pull/105) | test: add unit tests for host_evidence parsers |
 | `OPEN` | `poaspergillus/soroban-events` | [#52](https://github.com/poaspergillus/soroban-events/pull/52) | Add Docker image for CLI and GHCR publish workflow |
 | `OPEN` | `openslop/openslop` | [#1920](https://github.com/openslop/openslop/pull/1920) | fix(canvas): open New asset dialog from asset strip + |
 | `OPEN` | `Uhudsavasindankacanokcu2/unphone` | [#5](https://github.com/Uhudsavasindankacanokcu2/unphone/pull/5) | feat: add coredns blocklist export format |
@@ -45,8 +50,3 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 | `MERGED` | `lijunzh/hunch` | [#466](https://github.com/lijunzh/hunch/pull/466) | feat(rules): recognize CR as Crunchyroll streaming service |
 | `MERGED` | `clean09/segue-mixer` | [#25](https://github.com/clean09/segue-mixer/pull/25) | fix(cli): compare output and input files by device/inode |
 | `OPEN` | `msoedov/mesa` | [#51](https://github.com/msoedov/mesa/pull/51) | feat: add mesa worktrees list and prune command |
-| `MERGED` | `Aaqibhafeezkhan/GameVault` | [#212](https://github.com/Aaqibhafeezkhan/GameVault/pull/212) | fix(sound): close AudioContext on useSound unmount |
-| `MERGED` | `haseeb786-code/portal-app` | [#138](https://github.com/haseeb786-code/portal-app/pull/138) | Sanitize backticks and brackets in Telegram margin alerts |
-| `OPEN` | `PedValme/foreman` | [#191](https://github.com/PedValme/foreman/pull/191) | fix: read UTF-16 BOM text files for secret scanning |
-| `MERGED` | `aat19-06/EvalForge` | [#8](https://github.com/aat19-06/EvalForge/pull/8) | test: cover attempt budget violation in partial trace |
-| `OPEN` | `malkafen/sx` | [#581](https://github.com/malkafen/sx/pull/581) | fix: keep bad flag value intact when it contains " for " |

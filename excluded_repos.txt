@@ -28,6 +28,7 @@ argus-zest/argus-mobile
 AshhKetchup/kubectl-relay
 ashupednekar/litefunctions
 AstralSightStudios/AstroBox-Repo
+atomantic/solistation
 aws-samples/sample-amazon-connect-posture-assessment
 awslabs/cli-agent-orchestrator
 Axarva/dotfiles-2.0
@@ -67,6 +68,7 @@ ext/semantic-release-lerna
 F5Networks/f5-ipam-controller
 FactoryGameFan/factorio-blueprint-editor
 fahmeddd/radarbench
+fatihuzuntas/one-anything
 fatihuzuntas/unhusk
 FootprintAI/Containarium
 fredaime/sayfirst-control-plane
@@ -89,16 +91,19 @@ highflame-ai/zeroid
 himanshu5trpth/token-goblin
 hjun1052/skyline-map
 hvorragend/ha-blueprints
+iannini25/open-security-agent
 ijun17/centralu
 inguardians/peirates
 integry/propr
 intent-driven-ai/garura
+ipto-ai/.github
 Jatinprajapati7869/wordtide
 javierbits/repobeagle
 JoahanMorales/upiixia-agentic-kit
 johanix/tdns
 jpochyla/psst
 jsverify/jsverify
+kc975/video-diff
 Kitware/vtk-js
 Komet/MediaElch
 Konay1092/nestforge
