@@ -1,6 +1,6 @@
 # OSS Contributions Ledger (`Anshieee/oss-ledger`)
 
-Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-27 04:26 UTC`.
+Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-27 04:29 UTC`.
 
 > Public data only — no local paths, tokens, or secrets are stored here.
 
@@ -8,18 +8,23 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 
 | Metric | Count |
 |---|---:|
-| Total PRs logged | **166** |
-| Unique repos contributed to | **165** |
+| Total PRs logged | **171** |
+| Unique repos contributed to | **169** |
 | Merged | **37** |
-| Open | **119** |
+| Open | **124** |
 | Closed (unmerged) | **10** |
 | Skipped candidates logged | 180 |
-| Excluded repos | 233 |
+| Excluded repos | 237 |
 
 ## Recent PRs (latest 30)
 
 | State | Repo | PR | Title |
 |---|---|---|---|
+| `OPEN` | `poaspergillus/soroban-events` | [#52](https://github.com/poaspergillus/soroban-events/pull/52) | Add Docker image for CLI and GHCR publish workflow |
+| `OPEN` | `openslop/openslop` | [#1920](https://github.com/openslop/openslop/pull/1920) | fix(canvas): open New asset dialog from asset strip + |
+| `OPEN` | `Uhudsavasindankacanokcu2/unphone` | [#5](https://github.com/Uhudsavasindankacanokcu2/unphone/pull/5) | feat: add coredns blocklist export format |
+| `OPEN` | `Uhudsavasindankacanokcu2/airghost` | [#6](https://github.com/Uhudsavasindankacanokcu2/airghost/pull/6) | Discover HomeKit TXT metadata and classify camera categories |
+| `OPEN` | `hjun1052/skyline-map` | [#132](https://github.com/hjun1052/skyline-map/pull/132) | Add Russian translation of the city map guide |
 | `OPEN` | `hjun1052/skyline-map` | [#131](https://github.com/hjun1052/skyline-map/pull/131) | Add Japanese (ja) locale support |
 | `OPEN` | `bobhaotian/RAG-Crucible---Security-Reliability-Evaluation-Platform-for-RAG` | [#90](https://github.com/bobhaotian/RAG-Crucible---Security-Reliability-Evaluation-Platform-for-RAG/pull/90) | docs: document measured corpus scale and memory growth |
 | `OPEN` | `hannahro15/Musical-Match-Saga` | [#743](https://github.com/hannahro15/Musical-Match-Saga/pull/743) | test: add responsive style rule coverage |
@@ -45,8 +50,3 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 | `OPEN` | `PedValme/foreman` | [#191](https://github.com/PedValme/foreman/pull/191) | fix: read UTF-16 BOM text files for secret scanning |
 | `MERGED` | `aat19-06/EvalForge` | [#8](https://github.com/aat19-06/EvalForge/pull/8) | test: cover attempt budget violation in partial trace |
 | `OPEN` | `malkafen/sx` | [#581](https://github.com/malkafen/sx/pull/581) | fix: keep bad flag value intact when it contains " for " |
-| `MERGED` | `javierbits/repobeagle` | [#256](https://github.com/javierbits/repobeagle/pull/256) | ci: skip redundant non-required PR jobs |
-| `OPEN` | `Mermade/oas-kit` | [#656](https://github.com/Mermade/oas-kit/pull/656) | docs: expand CONTRIBUTING guidelines |
-| `OPEN` | `radiantearth/stac-spec` | [#1408](https://github.com/radiantearth/stac-spec/pull/1408) | docs: rename collection extents heading to extent |
-| `CLOSED` | `AidanWelch/OpenTrafficCamMap` | [#32](https://github.com/AidanWelch/OpenTrafficCamMap/pull/32) | Migrate US state/province keys to ISO 3166-2 codes |
-| `OPEN` | `openwhyd/openwhyd` | [#1029](https://github.com/openwhyd/openwhyd/pull/1029) | fix(email): handle non-JSON MailerSend error responses |

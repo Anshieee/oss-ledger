@@ -145,6 +145,7 @@ omerdeb/computer-use-linux
 OMPATHAKOP/creator-skills
 open-gsd/gsd-core
 OpenDataEnsemble/ode
+openslop/openslop
 opensourcedragon/cli-compat
 openvibely/openvibely
 openwhyd/openwhyd
@@ -156,6 +157,7 @@ pasekahq/paseka
 paul356/KiCad-AI-Assistant
 PedValme/foreman
 pgarrett-scripps/SagePeptideAmbiguityAnnotator
+poaspergillus/soroban-events
 pocketnetteam/pocketnet.core
 Podiom/Podiom
 pragmatest-dev/testerkit
@@ -215,6 +217,8 @@ toonvanstrijp/nestjs-i18n
 townsendmerino/ken
 tsiemens/gmail-tools
 Tuhin-SnapD/GoProxy
+Uhudsavasindankacanokcu2/airghost
+Uhudsavasindankacanokcu2/unphone
 UiPath/uipath-python
 ultradevx/oopsdex
 vega/vega
