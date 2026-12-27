@@ -119,6 +119,7 @@ jsverify/jsverify
 kapoorlabs/kiara-site-search
 kc975/video-diff
 Kitware/vtk-js
+kiwix/kiwix-desktop
 Komet/MediaElch
 Konay1092/nestforge
 Kuldeeep18/LeadOrbit

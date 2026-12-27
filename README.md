@@ -1,6 +1,6 @@
 # OSS Contributions Ledger (`Anshieee/oss-ledger`)
 
-Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-27 07:34 UTC`.
+Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-27 09:41 UTC`.
 
 > Public data only — no local paths, tokens, or secrets are stored here.
 
@@ -8,18 +8,19 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 
 | Metric | Count |
 |---|---:|
-| Total PRs logged | **206** |
-| Unique repos contributed to | **202** |
+| Total PRs logged | **207** |
+| Unique repos contributed to | **203** |
 | Merged | **37** |
-| Open | **159** |
+| Open | **160** |
 | Closed (unmerged) | **10** |
 | Skipped candidates logged | 180 |
-| Excluded repos | 270 |
+| Excluded repos | 271 |
 
 ## Recent PRs (latest 30)
 
 | State | Repo | PR | Title |
 |---|---|---|---|
+| `OPEN` | `kiwix/kiwix-desktop` | [#1693](https://github.com/kiwix/kiwix-desktop/pull/1693) | Localize date displayed in Library/Explore (Closes #1687) |
 | `OPEN` | `djeada/Standard-of-Iron` | [#1836](https://github.com/djeada/Standard-of-Iron/pull/1836) | Reject NaN and Infinity in the map JSON formatter |
 | `OPEN` | `plumarius/gander` | [#79](https://github.com/plumarius/gander/pull/79) | fix(crash): dedupe gdb's current frame written twice with thread apply all bt |
 | `OPEN` | `ReeceHarding/agent-skills` | [#97](https://github.com/ReeceHarding/agent-skills/pull/97) | fix: keep relative PYTHON working across test directories |
@@ -49,4 +50,3 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 | `OPEN` | `kapoorlabs/kiara-site-search` | [#6](https://github.com/kapoorlabs/kiara-site-search/pull/6) | Add --version flag to CLIs |
 | `OPEN` | `alissonlinneker/DataUrnas-BR` | [#59](https://github.com/alissonlinneker/DataUrnas-BR/pull/59) | fix: compare paper QR text with imgbu.dat character by character |
 | `OPEN` | `diasso-dev/diasso-scan` | [#84](https://github.com/diasso-dev/diasso-scan/pull/84) | Detect Perplexity's official Python and npm SDKs |
-| `OPEN` | `Uhudsavasindankacanokcu2/unleak` | [#5](https://github.com/Uhudsavasindankacanokcu2/unleak/pull/5) | fix(detect): mask JSON-escaped GCP service account PEM blocks |
