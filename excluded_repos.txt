@@ -57,6 +57,7 @@ cuga-project/cuga-apps
 d-kavinraja/openbridge
 datallmhub/ragctl
 diasso-dev/diasso-scan
+djeada/Standard-of-Iron
 docling-project/docling
 doobidoo/mcp-memory-service
 dsoftwareinc/gh-actions-manager
@@ -180,6 +181,7 @@ pasekahq/paseka
 paul356/KiCad-AI-Assistant
 PedValme/foreman
 pgarrett-scripps/SagePeptideAmbiguityAnnotator
+plumarius/gander
 poaspergillus/soroban-events
 pocketnetteam/pocketnet.core
 Podiom/Podiom

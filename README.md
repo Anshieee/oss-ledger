@@ -1,6 +1,6 @@
 # OSS Contributions Ledger (`Anshieee/oss-ledger`)
 
-Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-27 07:14 UTC`.
+Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-27 07:34 UTC`.
 
 > Public data only — no local paths, tokens, or secrets are stored here.
 
@@ -8,18 +8,20 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 
 | Metric | Count |
 |---|---:|
-| Total PRs logged | **204** |
-| Unique repos contributed to | **200** |
+| Total PRs logged | **206** |
+| Unique repos contributed to | **202** |
 | Merged | **37** |
-| Open | **157** |
+| Open | **159** |
 | Closed (unmerged) | **10** |
 | Skipped candidates logged | 180 |
-| Excluded repos | 268 |
+| Excluded repos | 270 |
 
 ## Recent PRs (latest 30)
 
 | State | Repo | PR | Title |
 |---|---|---|---|
+| `OPEN` | `djeada/Standard-of-Iron` | [#1836](https://github.com/djeada/Standard-of-Iron/pull/1836) | Reject NaN and Infinity in the map JSON formatter |
+| `OPEN` | `plumarius/gander` | [#79](https://github.com/plumarius/gander/pull/79) | fix(crash): dedupe gdb's current frame written twice with thread apply all bt |
 | `OPEN` | `ReeceHarding/agent-skills` | [#97](https://github.com/ReeceHarding/agent-skills/pull/97) | fix: keep relative PYTHON working across test directories |
 | `OPEN` | `jfillman/clearance` | [#807](https://github.com/jfillman/clearance/pull/807) | cli: warn when --all stops at 2000-item cap |
 | `OPEN` | `himanshu748/omnidev` | [#57](https://github.com/himanshu748/omnidev/pull/57) | fix(macos): enforce Vision Lab image size limit before read |
@@ -48,5 +50,3 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 | `OPEN` | `alissonlinneker/DataUrnas-BR` | [#59](https://github.com/alissonlinneker/DataUrnas-BR/pull/59) | fix: compare paper QR text with imgbu.dat character by character |
 | `OPEN` | `diasso-dev/diasso-scan` | [#84](https://github.com/diasso-dev/diasso-scan/pull/84) | Detect Perplexity's official Python and npm SDKs |
 | `OPEN` | `Uhudsavasindankacanokcu2/unleak` | [#5](https://github.com/Uhudsavasindankacanokcu2/unleak/pull/5) | fix(detect): mask JSON-escaped GCP service account PEM blocks |
-| `OPEN` | `atomantic/solistation` | [#434](https://github.com/atomantic/solistation/pull/434) | fix: remove unused leftover fields and helpers |
-| `OPEN` | `fatihuzuntas/one-anything` | [#12](https://github.com/fatihuzuntas/one-anything/pull/12) | Add select step for choosing an option in a <select> |
