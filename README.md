@@ -1,6 +1,6 @@
 # OSS Contributions Ledger (`Anshieee/oss-ledger`)
 
-Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-27 04:35 UTC`.
+Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-27 05:03 UTC`.
 
 > Public data only — no local paths, tokens, or secrets are stored here.
 
@@ -8,18 +8,19 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 
 | Metric | Count |
 |---|---:|
-| Total PRs logged | **181** |
-| Unique repos contributed to | **177** |
+| Total PRs logged | **182** |
+| Unique repos contributed to | **178** |
 | Merged | **37** |
-| Open | **134** |
+| Open | **135** |
 | Closed (unmerged) | **10** |
 | Skipped candidates logged | 180 |
-| Excluded repos | 245 |
+| Excluded repos | 246 |
 
 ## Recent PRs (latest 30)
 
 | State | Repo | PR | Title |
 |---|---|---|---|
+| `OPEN` | `aamirtechs/monday-board-doctor` | [#6](https://github.com/aamirtechs/monday-board-doctor/pull/6) | Add --encoding flag for non-UTF-8 CSV exports |
 | `OPEN` | `poaspergillus/soroban-events` | [#53](https://github.com/poaspergillus/soroban-events/pull/53) | feat: add SEP-41 token event preset decoder |
 | `OPEN` | `kapoorlabs/kiara-site-search` | [#6](https://github.com/kapoorlabs/kiara-site-search/pull/6) | Add --version flag to CLIs |
 | `OPEN` | `alissonlinneker/DataUrnas-BR` | [#59](https://github.com/alissonlinneker/DataUrnas-BR/pull/59) | fix: compare paper QR text with imgbu.dat character by character |
@@ -49,4 +50,3 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 | `OPEN` | `EschatiaLabs/reevesagents` | [#769](https://github.com/EschatiaLabs/reevesagents/pull/769) | fix: resolve preset actions by stored preset name |
 | `OPEN` | `celoramos/Code-Scope` | [#41](https://github.com/celoramos/Code-Scope/pull/41) | fix: classify wrong-argument-count errors |
 | `OPEN` | `NAMAN-VERMA-02/agentreplay` | [#22](https://github.com/NAMAN-VERMA-02/agentreplay/pull/22) | fix: kill process tree when agent timeout fires |
-| `OPEN` | `ptadigi/Telegram-Drive-Mount` | [#39](https://github.com/ptadigi/Telegram-Drive-Mount/pull/39) | test: add unit tests for internal/auth and internal/users |
