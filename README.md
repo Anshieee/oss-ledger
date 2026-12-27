@@ -1,6 +1,6 @@
 # OSS Contributions Ledger (`Anshieee/oss-ledger`)
 
-Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-27 04:31 UTC`.
+Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-27 04:34 UTC`.
 
 > Public data only — no local paths, tokens, or secrets are stored here.
 
@@ -8,18 +8,20 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 
 | Metric | Count |
 |---|---:|
-| Total PRs logged | **176** |
-| Unique repos contributed to | **174** |
+| Total PRs logged | **178** |
+| Unique repos contributed to | **175** |
 | Merged | **37** |
-| Open | **129** |
+| Open | **131** |
 | Closed (unmerged) | **10** |
 | Skipped candidates logged | 180 |
-| Excluded repos | 242 |
+| Excluded repos | 243 |
 
 ## Recent PRs (latest 30)
 
 | State | Repo | PR | Title |
 |---|---|---|---|
+| `OPEN` | `diasso-dev/diasso-scan` | [#84](https://github.com/diasso-dev/diasso-scan/pull/84) | Detect Perplexity's official Python and npm SDKs |
+| `OPEN` | `Uhudsavasindankacanokcu2/unleak` | [#5](https://github.com/Uhudsavasindankacanokcu2/unleak/pull/5) | fix(detect): mask JSON-escaped GCP service account PEM blocks |
 | `OPEN` | `atomantic/solistation` | [#434](https://github.com/atomantic/solistation/pull/434) | fix: remove unused leftover fields and helpers |
 | `OPEN` | `fatihuzuntas/one-anything` | [#12](https://github.com/fatihuzuntas/one-anything/pull/12) | Add select step for choosing an option in a <select> |
 | `OPEN` | `kc975/video-diff` | [#8](https://github.com/kc975/video-diff/pull/8) | Read MKV and WebM files without a stated length |
@@ -48,5 +50,3 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 | `OPEN` | `duskgrass/duskgrass` | [#7](https://github.com/duskgrass/duskgrass/pull/7) | fix: show Firefox and Thunderbird marks by window name |
 | `OPEN` | `The-Pulse-Engine/Empty-Pockets` | [#20](https://github.com/The-Pulse-Engine/Empty-Pockets/pull/20) | gif: add the GIF handler |
 | `MERGED` | `lijunzh/hunch` | [#466](https://github.com/lijunzh/hunch/pull/466) | feat(rules): recognize CR as Crunchyroll streaming service |
-| `MERGED` | `clean09/segue-mixer` | [#25](https://github.com/clean09/segue-mixer/pull/25) | fix(cli): compare output and input files by device/inode |
-| `OPEN` | `msoedov/mesa` | [#51](https://github.com/msoedov/mesa/pull/51) | feat: add mesa worktrees list and prune command |
