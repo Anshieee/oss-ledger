@@ -1,6 +1,6 @@
 # OSS Contributions Ledger (`Anshieee/oss-ledger`)
 
-Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-27 03:39 UTC`.
+Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-27 04:18 UTC`.
 
 > Public data only — no local paths, tokens, or secrets are stored here.
 
@@ -8,18 +8,24 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 
 | Metric | Count |
 |---|---:|
-| Total PRs logged | **153** |
-| Unique repos contributed to | **153** |
+| Total PRs logged | **159** |
+| Unique repos contributed to | **159** |
 | Merged | **37** |
-| Open | **106** |
+| Open | **112** |
 | Closed (unmerged) | **10** |
 | Skipped candidates logged | 180 |
-| Excluded repos | 221 |
+| Excluded repos | 227 |
 
 ## Recent PRs (latest 30)
 
 | State | Repo | PR | Title |
 |---|---|---|---|
+| `OPEN` | `Aaqibhafeezkhan/DeenTime` | [#145](https://github.com/Aaqibhafeezkhan/DeenTime/pull/145) | test(reminders): cover prayer scheduling across DST transitions |
+| `OPEN` | `bobhaotian/RAG-Crucible---Security-Reliability-Evaluation-Platform-for-RAG` | [#89](https://github.com/bobhaotian/RAG-Crucible---Security-Reliability-Evaluation-Platform-for-RAG/pull/89) | feat(cli): add validate command for spec pre-run checks |
+| `OPEN` | `TMHSDigital/GH-Arcade` | [#264](https://github.com/TMHSDigital/GH-Arcade/pull/264) | Fix sympathetic charge blast radius for touching enemies |
+| `OPEN` | `mrinaalr/CaseLinker` | [#182](https://github.com/mrinaalr/CaseLinker/pull/182) | Handle missing CLI inputs and missing graph ids |
+| `OPEN` | `EschatiaLabs/reevesagents` | [#769](https://github.com/EschatiaLabs/reevesagents/pull/769) | fix: resolve preset actions by stored preset name |
+| `OPEN` | `celoramos/Code-Scope` | [#41](https://github.com/celoramos/Code-Scope/pull/41) | fix: classify wrong-argument-count errors |
 | `OPEN` | `NAMAN-VERMA-02/agentreplay` | [#22](https://github.com/NAMAN-VERMA-02/agentreplay/pull/22) | fix: kill process tree when agent timeout fires |
 | `OPEN` | `ptadigi/Telegram-Drive-Mount` | [#39](https://github.com/ptadigi/Telegram-Drive-Mount/pull/39) | test: add unit tests for internal/auth and internal/users |
 | `OPEN` | `duskgrass/duskgrass` | [#7](https://github.com/duskgrass/duskgrass/pull/7) | fix: show Firefox and Thunderbird marks by window name |
@@ -44,9 +50,3 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 | `MERGED` | `d-kavinraja/openbridge` | [#225](https://github.com/d-kavinraja/openbridge/pull/225) | fix(proxy): preserve thinking/tool-choice/media translation fidelity |
 | `OPEN` | `remotestorage/remotestorage.js` | [#1463](https://github.com/remotestorage/remotestorage.js/pull/1463) | Clear IndexedDB cache before deleting on disconnect |
 | `OPEN` | `awslabs/cli-agent-orchestrator` | [#2066](https://github.com/awslabs/cli-agent-orchestrator/pull/2066) | fix(terminals): close all of a caller's waits with the deferred-failure notice ( |
-| `MERGED` | `ext/semantic-release-lerna` | [#345](https://github.com/ext/semantic-release-lerna/pull/345) | feat: validate plugin options in verifyConditions |
-| `OPEN` | `mesa/mesa-examples` | [#596](https://github.com/mesa/mesa-examples/pull/596) | Start example apps with the model their controls show |
-| `OPEN` | `Project-OSRM/osrm-text-instructions` | [#393](https://github.com/Project-OSRM/osrm-text-instructions/pull/393) | Fix continue, end of road, fork, merge, new name relying on default modifier |
-| `OPEN` | `UiPath/uipath-python` | [#2139](https://github.com/UiPath/uipath-python/pull/2139) | fix(cli): keep entry point uniqueId stable across uipath init runs |
-| `MERGED` | `Aaqibhafeezkhan/NoCodeComments` | [#168](https://github.com/Aaqibhafeezkhan/NoCodeComments/pull/168) | feat(language): handle fixed-format COBOL comment records |
-| `OPEN` | `springfall2008/batpred` | [#7024](https://github.com/springfall2008/batpred/pull/7024) | fix(web): escape Home Assistant names and units in the classic charts and contro |

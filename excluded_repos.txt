@@ -1,4 +1,5 @@
 Aadithya-kl/grokmap
+Aaqibhafeezkhan/DeenTime
 Aaqibhafeezkhan/GameVault
 Aaqibhafeezkhan/NoCodeComments
 aat19-06/EvalForge
@@ -29,11 +30,13 @@ aws-samples/sample-amazon-connect-posture-assessment
 awslabs/cli-agent-orchestrator
 Axarva/dotfiles-2.0
 bedah-kym/kazi-core
+bobhaotian/RAG-Crucible---Security-Reliability-Evaluation-Platform-for-RAG
 bonguynvan/tradecanvas
 brig-sh/brig
 bulwarkmail/webmail
 burnash/gspread
 caarlos0/env
+celoramos/Code-Scope
 chrischarli/ci-bloat-guard
 ClayMichael2004/apinot
 clean09/segue-mixer
@@ -53,6 +56,7 @@ dusan-maintains/oss-maintenance-log
 duskgrass/duskgrass
 EJRyan89/coding-agent-skills
 engram-agents/engram
+EschatiaLabs/reevesagents
 esploro-group/autoxgb
 eugenioenko/autentico
 ext/semantic-release-lerna
@@ -116,6 +120,7 @@ mertkayacs/xdfdet
 mesa/mesa-examples
 michalchudziak/react-native-geolocation
 MMHJIALOL/tagda-timer
+mrinaalr/CaseLinker
 msoedov/mesa
 mstpd/mstpd
 myballast/ballast
@@ -197,6 +202,7 @@ Swetrix/swetrix
 tagben/forgemesh
 The-Pulse-Engine/Empty-Pockets
 thurlow-research/HumanOversightSystem
+TMHSDigital/GH-Arcade
 tomi3-11/sentinel-monitor
 tomo-chan/panemux
 toonvanstrijp/nestjs-i18n
