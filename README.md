@@ -1,6 +1,6 @@
 # OSS Contributions Ledger (`Anshieee/oss-ledger`)
 
-Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-27 09:41 UTC`.
+Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-27 10:06 UTC`.
 
 > Public data only — no local paths, tokens, or secrets are stored here.
 
@@ -8,18 +8,19 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 
 | Metric | Count |
 |---|---:|
-| Total PRs logged | **207** |
-| Unique repos contributed to | **203** |
+| Total PRs logged | **208** |
+| Unique repos contributed to | **204** |
 | Merged | **37** |
-| Open | **160** |
+| Open | **161** |
 | Closed (unmerged) | **10** |
 | Skipped candidates logged | 180 |
-| Excluded repos | 271 |
+| Excluded repos | 272 |
 
 ## Recent PRs (latest 30)
 
 | State | Repo | PR | Title |
 |---|---|---|---|
+| `OPEN` | `hpcaitech/ColossalAI` | [#6665](https://github.com/hpcaitech/ColossalAI/pull/6665) | fix(triton): pass padding_option="zero" to boundary-checked block pointer loads  |
 | `OPEN` | `kiwix/kiwix-desktop` | [#1693](https://github.com/kiwix/kiwix-desktop/pull/1693) | Localize date displayed in Library/Explore (Closes #1687) |
 | `OPEN` | `djeada/Standard-of-Iron` | [#1836](https://github.com/djeada/Standard-of-Iron/pull/1836) | Reject NaN and Infinity in the map JSON formatter |
 | `OPEN` | `plumarius/gander` | [#79](https://github.com/plumarius/gander/pull/79) | fix(crash): dedupe gdb's current frame written twice with thread apply all bt |
@@ -49,4 +50,3 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 | `OPEN` | `poaspergillus/soroban-events` | [#53](https://github.com/poaspergillus/soroban-events/pull/53) | feat: add SEP-41 token event preset decoder |
 | `OPEN` | `kapoorlabs/kiara-site-search` | [#6](https://github.com/kapoorlabs/kiara-site-search/pull/6) | Add --version flag to CLIs |
 | `OPEN` | `alissonlinneker/DataUrnas-BR` | [#59](https://github.com/alissonlinneker/DataUrnas-BR/pull/59) | fix: compare paper QR text with imgbu.dat character by character |
-| `OPEN` | `diasso-dev/diasso-scan` | [#84](https://github.com/diasso-dev/diasso-scan/pull/84) | Detect Perplexity's official Python and npm SDKs |

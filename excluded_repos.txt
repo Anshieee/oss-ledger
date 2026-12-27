@@ -101,6 +101,7 @@ highflame-ai/zeroid
 himanshu5trpth/token-goblin
 himanshu748/omnidev
 hjun1052/skyline-map
+hpcaitech/ColossalAI
 hvorragend/ha-blueprints
 iannini25/open-security-agent
 ijun17/centralu
