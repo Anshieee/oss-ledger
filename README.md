@@ -1,6 +1,6 @@
 # OSS Contributions Ledger (`Anshieee/oss-ledger`)
 
-Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-27 04:18 UTC`.
+Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-27 04:26 UTC`.
 
 > Public data only — no local paths, tokens, or secrets are stored here.
 
@@ -8,18 +8,25 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 
 | Metric | Count |
 |---|---:|
-| Total PRs logged | **159** |
-| Unique repos contributed to | **159** |
+| Total PRs logged | **166** |
+| Unique repos contributed to | **165** |
 | Merged | **37** |
-| Open | **112** |
+| Open | **119** |
 | Closed (unmerged) | **10** |
 | Skipped candidates logged | 180 |
-| Excluded repos | 227 |
+| Excluded repos | 233 |
 
 ## Recent PRs (latest 30)
 
 | State | Repo | PR | Title |
 |---|---|---|---|
+| `OPEN` | `hjun1052/skyline-map` | [#131](https://github.com/hjun1052/skyline-map/pull/131) | Add Japanese (ja) locale support |
+| `OPEN` | `bobhaotian/RAG-Crucible---Security-Reliability-Evaluation-Platform-for-RAG` | [#90](https://github.com/bobhaotian/RAG-Crucible---Security-Reliability-Evaluation-Platform-for-RAG/pull/90) | docs: document measured corpus scale and memory growth |
+| `OPEN` | `hannahro15/Musical-Match-Saga` | [#743](https://github.com/hannahro15/Musical-Match-Saga/pull/743) | test: add responsive style rule coverage |
+| `OPEN` | `Aaqibhafeezkhan/CMS-Microfrontend` | [#34](https://github.com/Aaqibhafeezkhan/CMS-Microfrontend/pull/34) | fix(media): add download action for local media assets |
+| `OPEN` | `EschatiaLabs/Deixis` | [#125](https://github.com/EschatiaLabs/Deixis/pull/125) | Restore Minefield guidance after a flag toggle |
+| `OPEN` | `abderaouf-haneche/advanced-rust-calculator-presentation` | [#6](https://github.com/abderaouf-haneche/advanced-rust-calculator-presentation/pull/6) | Fix Try nav highlight when active on desktop |
+| `OPEN` | `diasso-dev/diasso-scan` | [#83](https://github.com/diasso-dev/diasso-scan/pull/83) | fix(scanner): detect xAI via @grok/sdk and api.grok.com |
 | `OPEN` | `Aaqibhafeezkhan/DeenTime` | [#145](https://github.com/Aaqibhafeezkhan/DeenTime/pull/145) | test(reminders): cover prayer scheduling across DST transitions |
 | `OPEN` | `bobhaotian/RAG-Crucible---Security-Reliability-Evaluation-Platform-for-RAG` | [#89](https://github.com/bobhaotian/RAG-Crucible---Security-Reliability-Evaluation-Platform-for-RAG/pull/89) | feat(cli): add validate command for spec pre-run checks |
 | `OPEN` | `TMHSDigital/GH-Arcade` | [#264](https://github.com/TMHSDigital/GH-Arcade/pull/264) | Fix sympathetic charge blast radius for touching enemies |
@@ -43,10 +50,3 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 | `OPEN` | `radiantearth/stac-spec` | [#1408](https://github.com/radiantearth/stac-spec/pull/1408) | docs: rename collection extents heading to extent |
 | `CLOSED` | `AidanWelch/OpenTrafficCamMap` | [#32](https://github.com/AidanWelch/OpenTrafficCamMap/pull/32) | Migrate US state/province keys to ISO 3166-2 codes |
 | `OPEN` | `openwhyd/openwhyd` | [#1029](https://github.com/openwhyd/openwhyd/pull/1029) | fix(email): handle non-JSON MailerSend error responses |
-| `OPEN` | `ServeRest/ServeRest` | [#667](https://github.com/ServeRest/ServeRest/pull/667) | fix: tirar email e senha do payload do token JWT |
-| `OPEN` | `Kitware/vtk-js` | [#3842](https://github.com/Kitware/vtk-js/pull/3842) | feat(Cell): consolidate intersectWithLine signature |
-| `OPEN` | `WordPress/wordpress-playground` | [#5024](https://github.com/WordPress/wordpress-playground/pull/5024) | [MCP] Read site info on scoped multisites |
-| `OPEN` | `SabakiHQ/Sabaki` | [#1162](https://github.com/SabakiHQ/Sabaki/pull/1162) | Ignore setup/edit nodes when numbering moves |
-| `MERGED` | `d-kavinraja/openbridge` | [#225](https://github.com/d-kavinraja/openbridge/pull/225) | fix(proxy): preserve thinking/tool-choice/media translation fidelity |
-| `OPEN` | `remotestorage/remotestorage.js` | [#1463](https://github.com/remotestorage/remotestorage.js/pull/1463) | Clear IndexedDB cache before deleting on disconnect |
-| `OPEN` | `awslabs/cli-agent-orchestrator` | [#2066](https://github.com/awslabs/cli-agent-orchestrator/pull/2066) | fix(terminals): close all of a caller's waits with the deferred-failure notice ( |

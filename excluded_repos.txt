@@ -1,8 +1,10 @@
 Aadithya-kl/grokmap
+Aaqibhafeezkhan/CMS-Microfrontend
 Aaqibhafeezkhan/DeenTime
 Aaqibhafeezkhan/GameVault
 Aaqibhafeezkhan/NoCodeComments
 aat19-06/EvalForge
+abderaouf-haneche/advanced-rust-calculator-presentation
 aboutcode-org/scancode-toolkit
 accreleus/quasar
 ACE-Music/ACE-Music-V1-Flash
@@ -46,6 +48,7 @@ crisptech/pixport
 cuga-project/cuga-apps
 d-kavinraja/openbridge
 datallmhub/ragctl
+diasso-dev/diasso-scan
 docling-project/docling
 doobidoo/mcp-memory-service
 dsoftwareinc/gh-actions-manager
@@ -56,6 +59,7 @@ dusan-maintains/oss-maintenance-log
 duskgrass/duskgrass
 EJRyan89/coding-agent-skills
 engram-agents/engram
+EschatiaLabs/Deixis
 EschatiaLabs/reevesagents
 esploro-group/autoxgb
 eugenioenko/autentico
@@ -76,12 +80,14 @@ GNS3/gns3-web-ui
 gombit-dev/gombit-forge
 goodput-dev/llmprogram-ts
 halilkesgin/prwitness
+hannahro15/Musical-Match-Saga
 HarshDubey23/SELLABLE
 haseeb786-code/portal-app
 HeshamFS/materials-simulation-skills
 hfaran/piazza-api
 highflame-ai/zeroid
 himanshu5trpth/token-goblin
+hjun1052/skyline-map
 hvorragend/ha-blueprints
 ijun17/centralu
 inguardians/peirates
