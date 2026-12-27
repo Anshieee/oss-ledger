@@ -8,10 +8,10 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 
 | Metric | Count |
 |---|---:|
-| Total PRs logged | **180** |
+| Total PRs logged | **181** |
 | Unique repos contributed to | **177** |
 | Merged | **37** |
-| Open | **133** |
+| Open | **134** |
 | Closed (unmerged) | **10** |
 | Skipped candidates logged | 180 |
 | Excluded repos | 245 |
@@ -20,6 +20,7 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 
 | State | Repo | PR | Title |
 |---|---|---|---|
+| `OPEN` | `poaspergillus/soroban-events` | [#53](https://github.com/poaspergillus/soroban-events/pull/53) | feat: add SEP-41 token event preset decoder |
 | `OPEN` | `kapoorlabs/kiara-site-search` | [#6](https://github.com/kapoorlabs/kiara-site-search/pull/6) | Add --version flag to CLIs |
 | `OPEN` | `alissonlinneker/DataUrnas-BR` | [#59](https://github.com/alissonlinneker/DataUrnas-BR/pull/59) | fix: compare paper QR text with imgbu.dat character by character |
 | `OPEN` | `diasso-dev/diasso-scan` | [#84](https://github.com/diasso-dev/diasso-scan/pull/84) | Detect Perplexity's official Python and npm SDKs |
@@ -49,4 +50,3 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 | `OPEN` | `celoramos/Code-Scope` | [#41](https://github.com/celoramos/Code-Scope/pull/41) | fix: classify wrong-argument-count errors |
 | `OPEN` | `NAMAN-VERMA-02/agentreplay` | [#22](https://github.com/NAMAN-VERMA-02/agentreplay/pull/22) | fix: kill process tree when agent timeout fires |
 | `OPEN` | `ptadigi/Telegram-Drive-Mount` | [#39](https://github.com/ptadigi/Telegram-Drive-Mount/pull/39) | test: add unit tests for internal/auth and internal/users |
-| `OPEN` | `duskgrass/duskgrass` | [#7](https://github.com/duskgrass/duskgrass/pull/7) | fix: show Firefox and Thunderbird marks by window name |
