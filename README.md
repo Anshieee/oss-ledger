@@ -1,6 +1,6 @@
 # OSS Contributions Ledger (`Anshieee/oss-ledger`)
 
-Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-30 16:09 UTC`.
+Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `2026-12-30 16:10 UTC`.
 
 > Public data only — no local paths, tokens, or secrets are stored here.
 
@@ -10,8 +10,8 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 |---|---:|
 | Total PRs logged | **209** |
 | Unique repos contributed to | **204** |
-| Merged | **94** |
-| Open | **92** |
+| Merged | **95** |
+| Open | **91** |
 | Closed (unmerged) | **23** |
 | Skipped candidates logged | 180 |
 | Excluded repos | 272 |
@@ -43,7 +43,7 @@ Auto-synced public ledger for `daily-oss-prs` across machines. Last updated: `20
 | `CLOSED` | `xdfkenny/xdfkenny-Modules` | [#15](https://github.com/xdfkenny/xdfkenny-Modules/pull/15) | fix(animesfhd): align registry manifestUrl with template alias |
 | `MERGED` | `24f3004979/ganitchakshu` | [#4](https://github.com/24f3004979/ganitchakshu/pull/4) | Add visualization utility |
 | `MERGED` | `BinaryBaconLabs/todo-app` | [#83](https://github.com/BinaryBaconLabs/todo-app/pull/83) | feat: show search match count |
-| `OPEN` | `ohi07/LaTeXuno` | [#16](https://github.com/ohi07/LaTeXuno/pull/16) | Doctor: show actionable glyph guidance before details |
+| `MERGED` | `ohi07/LaTeXuno` | [#16](https://github.com/ohi07/LaTeXuno/pull/16) | Doctor: show actionable glyph guidance before details |
 | `MERGED` | `zz-plant/tear-health` | [#8](https://github.com/zz-plant/tear-health/pull/8) | feat(launch): add 9:16 vertical launch film cut |
 | `OPEN` | `hackinglabs-stack/proziphl` | [#25](https://github.com/hackinglabs-stack/proziphl/pull/25) | Test archive opening in Fedora RPM smoke test |
 | `MERGED` | `brishabkc24/devperks-map` | [#23](https://github.com/brishabkc24/devperks-map/pull/23) | Let links.py check only named offers |
